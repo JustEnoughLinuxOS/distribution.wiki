@@ -714,7 +714,7 @@ SELECT+R2:    fast-forward toggle
   </tr>
   <tr>
   <td colspan=2>
-DIGITAL</td></tr>
+<strong>DIGITAL</strong></td></tr>
   <tr><td>
 A      </td><td>1  (305)</td></tr>
   <tr><td>
@@ -750,7 +750,7 @@ DPAD LEFT       </td><td>15 (546)     </td></tr>
   <tr><td>
 DPAD RIGHT      </td><td>16 (547)     </td></tr>
   <tr><td colspan=2>
-ANALOG</td></tr>
+<strong>ANALOG</strong></td></tr>
   <tr><td>
 LEFTANALOGLEFT   </td><td>AXIS 0 -ve</td></tr>
   <tr><td>
@@ -770,7 +770,7 @@ RIGHTANALOGDOWN  </td><td>AXIS 3 +ve</td>
   </tr>
 </table>
 
-### Retrieving emulator and core details from JELOS
+## Retrieving emulator and core details from JELOS
 
 <a href="https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/jelos/package.mk#L23">JELOS package list</a> 
   

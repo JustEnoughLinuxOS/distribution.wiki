@@ -714,38 +714,57 @@ SELECT+R2:    fast-forward toggle
   </tr>
   <tr>
   <td valign="top">
-
-```
 DIGITAL
-A               </td><td>1  (305)</td>
-B               0  (304)
-X               2  (307)
-Y               3  (308)
-L1              4  (310)
-L2              6  (312)
-L3              11 (317)
-R1              5  (311)
-R2              7  (313)
-R3              12 (318)
-SELECT          8  (314)
-START           9  (315)
-HOTKEY ENABLE   10 (316)
-DPAD UP         13 (544)
-DPAD DOWN       14 (545)
-DPAD LEFT       15 (546)
-DPAD RIGHT      16 (547)
-
+A      </td><td>1  (305)</td></tr>
+  <tr>
+B      </td><td>0  (304)</td></tr>
+  <tr>
+X      </td><td>2  (307)</td></tr>
+  <tr>
+Y      </td><td>3  (308)</td></tr>
+  <tr>
+L1     </td><td>4  (310)</td></tr>
+  <tr>
+L2     </td><td>6  (312)</td></tr>
+  <tr>
+L3     </td><td>11 (317)</td></tr>
+  <tr>
+R1     </td><td>5  (311)</td></tr>
+  <tr>
+R2     </td><td>7  (313)</td></tr>
+  <tr>
+R3     </td><td>12 (318)</td></tr>
+  <tr>
+SELECT </td><td>8  (314)</td></tr>
+  <tr>
+START  </td><td>9  (315)</td></tr>
+  <tr>
+HOTKEY ENABLE   </td><td>10 (316)     </td></tr>
+  <tr>
+DPAD UP         </td><td>13 (544)     </td></tr>
+  <tr>
+DPAD DOWN       </td><td>14 (545)     </td></tr>
+  <tr>
+DPAD LEFT       </td><td>15 (546)     </td></tr>
+  <tr>
+DPAD RIGHT      </td><td>16 (547)     </td></tr>
+  <tr>
 ANALOG
-LEFTANALOGLEFT   AXIS 0 -ve
-LEFTANALOGRIGHT  AXIS 0 +ve
-LEFTANALOGUP     AXIS 1 -ve
-LEFTANALOGDOWN   AXIS 1 +ve
-RIGHTANALOGLEFT  AXIS 2 -ve
-RIGHTANALOGRIGHT AXIS 2 +ve
-RIGHTANALOGUP    AXIS 3 -ve
-RIGHTANALOGDOWN  AXIS 3 +ve
-```
-</td>
+LEFTANALOGLEFT   </td><td>AXIS 0 -ve</td></tr>
+  <tr>
+LEFTANALOGRIGHT  </td><td>AXIS 0 +ve</td></tr>
+  <tr>
+LEFTANALOGUP     </td><td>AXIS 1 -ve</td></tr>
+  <tr>
+LEFTANALOGDOWN   </td><td>AXIS 1 +ve</td></tr>
+  <tr>
+RIGHTANALOGLEFT  </td><td>AXIS 2 -ve</td></tr>
+  <tr>
+RIGHTANALOGRIGHT </td><td>AXIS 2 +ve</td></tr>
+  <tr>
+RIGHTANALOGUP    </td><td>AXIS 3 -ve</td></tr>
+  <tr>
+RIGHTANALOGDOWN  </td><td>AXIS 3 +ve</td>
   </tr>
 </table>
 

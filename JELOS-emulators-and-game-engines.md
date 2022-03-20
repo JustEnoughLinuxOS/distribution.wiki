@@ -563,7 +563,7 @@ https://github.com/JustEnoughLinuxOS/distribution
   </tr>
 </table>
 
-## Emulators and Keys
+# Emulators and Key Assignments
 <table>
   <tr style="vertical-align:top">
     <th align="left">Emulator</th><th align="left">Notes</th>
@@ -590,7 +590,7 @@ https://github.com/JustEnoughLinuxOS/distribution
     <td><a href="https://github.com/drfrag666/gzdoom">lzdoom</a></td><td><a href="https://zdoom.org/wiki/IWAD">Game Engine</a></td>
   </tr>
   <tr>
-    <td valign="top">><a href="https://github.com/mupen64plus/mupen64plus-video-glide64mk2">mupen64plus (mupen64plussa)</a></td><td><a href="https://mupen64plus.org/docs">Standalone</a>
+    <td valign="top"><a href="https://github.com/mupen64plus/mupen64plus-video-glide64mk2">mupen64plus (mupen64plussa)</a></td><td><a href="https://mupen64plus.org/docs">Standalone</a>
     
 ```
 SELECT        hotkey enable
@@ -625,7 +625,7 @@ Z and L button assignment can be changed in ES.
 </td>
   </tr>
   <tr>
-    <td valign="top">><a href="https://github.com/DCurrent/openbor">Openbor</a></td><td><a href="https://www.chronocrash.com/forum/index.php?resources/">Standalone</a>
+    <td valign="top"><a href="https://github.com/DCurrent/openbor">Openbor</a></td><td><a href="https://www.chronocrash.com/forum/index.php?resources/">Standalone</a>
     
 ```
 START         start, confirm
@@ -705,6 +705,13 @@ SELECT+R2:    fast-forward toggle
   <tr>
     <td><a href="https://github.com/christianhaitian/PortMaster/blob/main/README.md">Port Master</a></td><td><a href="https://github.com/christianhaitian/PortMaster/wiki">Port Installer</a></td>
   </tr>
+</table>
+
+## Emulators and Key Assignments
+<table>
+  <tr style="vertical-align:top">
+    <th align="left">Joypad Button</th><th align="left">Codes</th>
+  </tr>
   <tr>
   <td valign="top"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">JELOS Button Codes</a></td><td>
 
@@ -742,7 +749,7 @@ RIGHTANALOGDOWN  AXIS 3 +ve
 ```
 </td>
   </tr>
-</table>
+
 
 ### Retrieving emulator and core details from JELOS
 

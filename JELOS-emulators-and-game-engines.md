@@ -402,7 +402,7 @@ https://github.com/JustEnoughLinuxOS/distribution
     <td>SA: <a href="https://git.tuxfamily.org/hatari/hatari.git">HATARISA</a></td>
   </tr>
   <tr>
-    <td rowspan="7" valign="top">Commodore</td><td rowspan="2">Amiga</td><td>RA: <a href="https://docs.libretro.com/library/puae"><strong>(puae)</strong></a>, <a href="https://github.com/libretro/uae4arm-libretro">uae4arm</a></td><td rowspan=2>
+    <td rowspan="11" valign="top">Commodore</td><td rowspan="2">Amiga</td><td>RA: <a href="https://docs.libretro.com/library/puae"><strong>(puae)</strong></a>, <a href="https://github.com/libretro/uae4arm-libretro">uae4arm</a></td><td rowspan=2>
 
 ```amiga```</td><td rowspan=2>.zip .ZIP .adf .ADF .uae .UAE .ipf .IPF .dms .DMS .adz .ADZ .lha .LHA .m3u .M3U .hdf .HDF .hdz .HDZ</td><td><a href="https://docs.libretro.com/library/puae/#bios">puae</a>, <a href="https://github.com/libretro/uae4arm-libretro#uae4arm-libretro">uae4arm</a></td>
   </tr>
@@ -420,7 +420,7 @@ https://github.com/JustEnoughLinuxOS/distribution
 ```c128```</td><td>.d64 .D64 .d71 .D71 .d80 .D80 .d81 .D81 .d82 .D82 .g64 .G64 .g41 .G41 .x64 .X64 .t64 .T64 .tap .TAP .prg .PRG .p00 .P00 .crt .CRT .bin .BIN .d6z .D6Z .d7z .D7Z .d8z .D8Z .g6z .G6Z .g4z .G4Z .x6z .X6Z .cmd .CMD .m3u .M3U .vsf .VSF .nib .NIB .nbz .NBZ .zip .ZIP</td><td><a href="https://docs.libretro.com/library/vice/#c128">vice x128</a></td>
   </tr>
   <tr>
-    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa></a></td>standalone</td>
+    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa)</a></td>standalone</td>
   </tr>
   <tr>
     <td rowspan=2>Commodore 16</td><td>RA: <a href="https://docs.libretro.com/library/vice"><strong>(vice_xplus4)</strong></a></td><td rowspan=2>
@@ -428,7 +428,7 @@ https://github.com/JustEnoughLinuxOS/distribution
 ```c16```</td><td>.d64 .D64 .d71 .D71 .d80 .D80 .d81 .D81 .d82 .D82 .g64 .G64 .g41 .G41 .x64 .X64 .t64 .T64 .tap .TAP .prg .PRG .p00 .P00 .crt .CRT .bin .BIN .d6z .D6Z .d7z .D7Z .d8z .D8Z .g6z .G6Z .g4z .G4Z .x6z .X6Z .cmd .CMD .m3u .M3U .vsf .VSF .nib .NIB .nbz .NBZ .zip .ZIP</td><td></td>
   </tr>
   <tr>
-    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa></a></td>standalone</td>
+    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa)</a></td>standalone</td>
   </tr>
   <tr>
     <td rowspan=2>Commodore 64</td><td>RA: <a href="https://docs.libretro.com/library/vice"><strong>(vice_x64)</strong></a></td><td rowspan=2>
@@ -436,7 +436,7 @@ https://github.com/JustEnoughLinuxOS/distribution
 ```c64```</td><td>.d64 .D64 .d71 .D71 .d80 .D80 .d81 .D81 .d82 .D82 .g64 .G64 .g41 .G41 .x64 .X64 .t64 .T64 .tap .TAP .prg .PRG .p00 .P00 .crt .CRT .bin .BIN .d6z .D6Z .d7z .D7Z .d8z .D8Z .g6z .G6Z .g4z .G4Z .x6z .X6Z .cmd .CMD .m3u .M3U .vsf .VSF .nib .NIB .nbz .NBZ .zip .ZIP</td><td><a href="https://docs.libretro.com/library/vice/#c64-fastaccurate">vice x64</a></td>
   </tr>
   <tr>
-    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa></a></td>standalone</td>
+    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa)</a></td>standalone</td>
   </tr>
   <tr>
     <td rowspan=2>Commodore VIC-20</td><td>RA: <a href="https://docs.libretro.com/library/vice"><strong>(vice_xvic)</strong></a></td><td rowspan=2>
@@ -444,7 +444,7 @@ https://github.com/JustEnoughLinuxOS/distribution
 ```vic20```</td><td>.20 .40 .60 .a0 .A0 .b0 .B0 .d64 .D64 .d71 .D71 .d80 .D80 .d81 .D81 .d82 .D82 .g64 .G64 .g41 .G41 .x64 .X64 .t64 .T64 .tap .TAP .prg .PRG .p00 .P00 .crt .CRT .bin .BIN .gz .GZ .d6z .D6Z .d7z .D7Z .d8z .D8Z .g6z .G6Z .g4z .G4Z .x6z .X6Z .cmd .CMD .m3u .M3U .vsf .VSF .nib .NIB .nbz .NBZ .zip .ZIP</td><td></td>
   </tr>
   <tr>
-    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa></a></td>standalone</td>
+    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa)</a></td>standalone</td>
   </tr>
   <tr>
     <td rowspan="3" valign="top">Microsoft</td><td>MS-DOS</td><td>RA: <a href="https://github.com/schellingb/dosbox-pure"><strong>(dosbox_pure)</strong></a>, <a href="https://github.com/libretro/dosbox-svn">dosbox_svn</a></td><td>

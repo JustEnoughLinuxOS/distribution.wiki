@@ -707,19 +707,17 @@ SELECT+R2:    fast-forward toggle
   </tr>
 </table>
 
-## Emulators and Key Assignments
+## JELOS Button Codes
 <table>
   <tr style="vertical-align:top">
-    <th align="left">Joypad Button</th><th align="left">Codes</th>
+    <th align="left">Joypad Button</th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">Button Codes</a></th>
   </tr>
   <tr>
-  <td valign="top"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">JELOS Button Codes</a></td><td>
+  <td valign="top">
 
 ```
-RETROGAME_JOYPAD
-
 DIGITAL
-A               1  (305)
+A               </td><td>1  (305)</td>
 B               0  (304)
 X               2  (307)
 Y               3  (308)
@@ -749,7 +747,7 @@ RIGHTANALOGDOWN  AXIS 3 +ve
 ```
 </td>
   </tr>
-
+</table>
 
 ### Retrieving emulator and core details from JELOS
 

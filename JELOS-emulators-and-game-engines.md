@@ -680,7 +680,7 @@ R3            PPSSPPSDL menu
     <td><a href="https://www.scummvm.org">Scummmvm (Scummvmsa)</a></td><td><a href="https://www.scummvm.org/compatibility/">Standalone</a></td>
   </tr>
   <tr>
-    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa)</a></td><td><a href="https://vice-emu.sourceforge.io/vice_2.html#SEC5">Standalone</a>
+    <td valign="top"><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa)</a></td><td><a href="https://vice-emu.sourceforge.io/vice_2.html#SEC5">Standalone</a>
 
 ```
 SELECT        onscreen keyboard
@@ -701,6 +701,8 @@ Games will require keyboard key presses to progress through messages and to laun
 SELECT to show onscreen keyboard, left analog/d-pad to move cursor, B to confirm 
 
 C= on keyboard resets the machine
+
+L2 to assign highlighted key or menu function to gamepad button (save config to retain)
 
 To cancel onscreen keyboard, move cursor to blank area and A/L1 to close keyboard
 or click on X in top left corner of keyboard

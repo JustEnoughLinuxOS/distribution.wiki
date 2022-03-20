@@ -668,6 +668,9 @@ R3            PPSSPPSDL menu
     <td><a href="https://www.scummvm.org">Scummmvm (Scummvmsa)</a></td><td><a href="https://www.scummvm.org/compatibility/">Standalone</a></td>
   </tr>
   <tr>
+    <td>Vice (Vicesa></td><td>Standalone</td>
+  </tr>
+  <tr>
     <td valign="top"><a href="http://wiki.yabause.org/index.php5?title=Documentations">Yabasanshiro</a></td><td><a href="http://www.uoyabause.org">Standalone</a>
     
 ```

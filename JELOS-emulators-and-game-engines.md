@@ -680,7 +680,32 @@ R3            PPSSPPSDL menu
     <td><a href="https://www.scummvm.org">Scummmvm (Scummvmsa)</a></td><td><a href="https://www.scummvm.org/compatibility/">Standalone</a></td>
   </tr>
   <tr>
-    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa></a></td><td><a href="https://vice-emu.sourceforge.io/vice_2.html#SEC5">Standalone</a></td>
+    <td><a href="https://vice-emu.sourceforge.io/vice_toc.html">vice (vicesa)</a></td><td><a href="https://vice-emu.sourceforge.io/vice_2.html#SEC5">Standalone</a>
+
+```
+SELECT        onscreen keyboard
+START         show menu
+A             back (in menus); show menu
+B             fire (joystick port 1); confirm (in menus)
+L1            back (in menus); show menu
+L2            assign hotkey
+L3            fire (joystick port 2)
+R1            confirm (in menus)
+R2            swap joystick port (either [left analog + B=fire] or [right analog + L3=fire])
+
+Notes: 
+
+Games will require keyboard key presses to progress through messages and to launch (e.g. SPACE, RSTR [run/start], F3, F7). Press SELECT to show onscreen keyboard, use left analog/d-pad to move cursor, B to confirm. 
+
+To cancel onscreen keyboard, either move cursor to blank space (not a key) and press A/L1 to close keyboard, or click on X in top left corner of keyboard.
+
+Joystick can be assigned to port 1: [left analog] + [B = fire] or port 2: [right analog] + [L3 = fire]. Press R2 to switch ports.
+
+C= on keyboard resets the machine.
+
+To quit, press START, use up/down to highlight Exit Emulator (bottom of menu), press B to confirm
+```
+</td>
   </tr>
   <tr>
     <td valign="top"><a href="http://wiki.yabause.org/index.php5?title=Documentations">Yabasanshiro</a></td><td><a href="http://www.uoyabause.org">Standalone</a>

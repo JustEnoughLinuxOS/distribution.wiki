@@ -713,57 +713,59 @@ SELECT+R2:    fast-forward toggle
     <th align="left">Joypad Button</th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">Button Codes</a></th>
   </tr>
   <tr>
-  <td valign="top">
-DIGITAL
+  <td colspan=2>
+DIGITAL</td></tr>
+  <tr><td>
 A      </td><td>1  (305)</td></tr>
-  <tr>
+  <tr><td>
 B      </td><td>0  (304)</td></tr>
-  <tr>
+  <tr><td>
 X      </td><td>2  (307)</td></tr>
-  <tr>
+  <tr><td>
 Y      </td><td>3  (308)</td></tr>
-  <tr>
+  <tr><td>
 L1     </td><td>4  (310)</td></tr>
-  <tr>
+  <tr><td>
 L2     </td><td>6  (312)</td></tr>
-  <tr>
+  <tr><td>
 L3     </td><td>11 (317)</td></tr>
-  <tr>
+  <tr><td>
 R1     </td><td>5  (311)</td></tr>
-  <tr>
+  <tr><td>
 R2     </td><td>7  (313)</td></tr>
-  <tr>
+  <tr><td>
 R3     </td><td>12 (318)</td></tr>
-  <tr>
+  <tr><td>
 SELECT </td><td>8  (314)</td></tr>
-  <tr>
+  <tr><td>
 START  </td><td>9  (315)</td></tr>
-  <tr>
+  <tr><td>
 HOTKEY ENABLE   </td><td>10 (316)     </td></tr>
-  <tr>
+  <tr><td>
 DPAD UP         </td><td>13 (544)     </td></tr>
-  <tr>
+  <tr><td>
 DPAD DOWN       </td><td>14 (545)     </td></tr>
-  <tr>
+  <tr><td>
 DPAD LEFT       </td><td>15 (546)     </td></tr>
-  <tr>
+  <tr><td>
 DPAD RIGHT      </td><td>16 (547)     </td></tr>
-  <tr>
-ANALOG
+  <tr><td colspan=2>
+ANALOG</td></tr>
+  <tr><td>
 LEFTANALOGLEFT   </td><td>AXIS 0 -ve</td></tr>
-  <tr>
+  <tr><td>
 LEFTANALOGRIGHT  </td><td>AXIS 0 +ve</td></tr>
-  <tr>
+  <tr><td>
 LEFTANALOGUP     </td><td>AXIS 1 -ve</td></tr>
-  <tr>
+  <tr><td>
 LEFTANALOGDOWN   </td><td>AXIS 1 +ve</td></tr>
-  <tr>
+  <tr><td>
 RIGHTANALOGLEFT  </td><td>AXIS 2 -ve</td></tr>
-  <tr>
+  <tr><td>
 RIGHTANALOGRIGHT </td><td>AXIS 2 +ve</td></tr>
-  <tr>
+  <tr><td>
 RIGHTANALOGUP    </td><td>AXIS 3 -ve</td></tr>
-  <tr>
+  <tr><td>
 RIGHTANALOGDOWN  </td><td>AXIS 3 +ve</td>
   </tr>
 </table>

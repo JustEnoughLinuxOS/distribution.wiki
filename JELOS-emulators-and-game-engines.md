@@ -31,7 +31,7 @@ https://github.com/JustEnoughLinuxOS/distribution
 ```fbneo```</td><td>.7z .zip .7Z .ZIP</td><td><a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a>, <a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a></td>
   </tr>
   <tr>
-    <td valign="top">MAME</td><td valign="top">Various</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td rowspan=2>
+    <td valign="top">MAME</td><td valign="top">Various</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td>
 
 ```mame```</td><td valign="top">.7z .7Z .zip .ZIP</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
   </tr>

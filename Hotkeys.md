@@ -184,7 +184,7 @@ SELECT+R2:    fast-forward toggle
   </tr>
 </table>
 
-## JELOS Button Codes
+# Button Codes
 <table>
   <tr style="vertical-align:top">
     <th align="left">Joypad Button</th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">Button Codes</a></th>

@@ -57,7 +57,7 @@ limitations under the License.
 ## Network Access
 * The username for ssh and samba access is "root".  The root password is generated during every boot, it can be found in the System Settings menu.
 
-## RetroArch Hotkeys
+## RetroArch [Hotkeys](https://github.com/JustEnoughLinuxOS/distribution/wiki/Hotkeys)
 * Hotkey Enable: Select (Hold)
   * Exit: Start (Press Twice)
   * Menu: X
@@ -70,7 +70,7 @@ limitations under the License.
 ## Credits
 Like any Linux distribution, this project is not the work of one person.  It is the work of many persons all over the world who have developed the open source bits without which this project could not exist.  Special thanks to 351ELEC, EmuELEC, CoreELEC, LibreELEC, Anbernic, and developers across the ARM handheld community.
 
-## Frequently Asked Questions
+## [Frequently Asked Questions](https://github.com/JustEnoughLinuxOS/distribution/wiki/Frequently-Asked-Questions)
 * Does JELOS offer any formal support?
   * No. JELOS is something that we develop for fun, it is provided as-is.  There are a variety of avenues to seek community help, but this is a tinkerer's distribution so you may need to get your hands dirty to solve your problems.
 * Do you plan to add additional ports, software, or emulators?

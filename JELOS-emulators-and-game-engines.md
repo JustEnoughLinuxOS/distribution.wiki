@@ -8,12 +8,9 @@ https://github.com/JustEnoughLinuxOS/distribution
     <th align="left">System</th><th align="left">Manufacturer</th><th align="left">Emulator</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios</th>
   </tr>
   <tr>
-    <td rowspan=2 valign="top">Arcade</td><td rowspan=2 valign="top">Various</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td rowspan=2>
+    <td valign="top">Arcade</td><td rowspan=2 valign="top">Various</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td>
 
-```arcade```</td><td rowspan=2 valign="top">.zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://www.advancemame.it/readme">AdvanceMame</a></td><td><a href="https://www.advancemame.it/download">Mame 0.106</a></td>
+```arcade```</td><td valign="top">.zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
   </tr>
   <tr>
     <td>Atomiswave</td><td>Sammy</td><td>RA: <a href="https://docs.libretro.com/library/flycast"><strong>(flycast)</strong></a></td><td>
@@ -34,12 +31,9 @@ https://github.com/JustEnoughLinuxOS/distribution
 ```fbneo```</td><td>.7z .zip .7Z .ZIP</td><td><a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a>, <a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a></td>
   </tr>
   <tr>
-    <td rowspan=2 valign="top">MAME</td><td rowspan=2 valign="top">Various</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td rowspan=2>
+    <td valign="top">MAME</td><td valign="top">Various</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td rowspan=2>
 
-```mame```</td><td rowspan=2 valign="top">.7z .7Z .zip .ZIP</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://www.advancemame.it/readme">AdvanceMame</a></td><td><a href="https://www.advancemame.it/download">Mame 0.106</a></td>
+```mame```</td><td valign="top">.7z .7Z .zip .ZIP</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
   </tr>
   <tr>
     <td>Naomi</td><td>Sega</td><td>RA: <a href="https://docs.libretro.com/library/flycast"><strong>(flycast)</strong></a></td><td>
@@ -581,9 +575,6 @@ https://github.com/JustEnoughLinuxOS/distribution
     <th align="left">Emulator</th><th align="left">Notes</th>
   </tr>
   <tr>
-    <td><a href="https://www.advancemame.it/readme">AdvanceMame</a></td><td><a href="https://www.advancemame.it/download">Standalone</a></td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/midwan/amiberry/wiki">Amiberry</a></td><td><a href="https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)">Standalone</a></td>
   </tr>
   <tr>
@@ -692,7 +683,7 @@ L2            assign hotkey
 L3            fire (joystick port 2)
 R1            confirm (in menus)
 R2            swap joystick port (either [left analog + B=fire] or [right analog + L3=fire])
-
+```
 Notes: 
 
 Games will require keyboard key presses to progress through messages and to launch 
@@ -712,7 +703,6 @@ port 1: [left analog] + [B = fire]
 port 2: [right analog] + [L3 = fire].
 
 To quit emulator, START, highlight Exit Emulator, B to confirm
-```
 </td>
   </tr>
   <tr>

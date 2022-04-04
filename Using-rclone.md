@@ -8,7 +8,7 @@ JELOS now supports mounting cloud volumes, and backing up and restoring save gam
 To set up rclone, open an ssh connection to your handheld using PowerShell ssh, putty, or ssh on Linux and Mac.
 * Username: root (all lower case!)
 * Password: (To get the root password, press Start, then Select System Settings.)
-* Connection: (Your device, example RG551 or RG351MP.)
+* Connection: (Your device, example RG552 or RG351MP.)
 
 ### Example using PowerShell ssh, Linux, or macOS:
 ```ssh root@RG552```

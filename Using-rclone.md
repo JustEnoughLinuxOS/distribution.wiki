@@ -20,7 +20,7 @@ Now that you're connected you will need to configure Rclone.  This process is me
 * [Rclone Headless Configuration](https://rclone.org/remote_setup/)
 
 ### Using Rclone
-In JELOS you are able to mount your cloud drive like any other storage device, as long as you are network connected.  To mount your cloud drive, press Start, select Network Settings, and then select the Mount Cloud Drive option.  This drive is available on /storage/cloud by default, and is accessible from ssh and from 351Files.
+In JELOS you are able to mount your cloud drive like any other storage device, as long as you are network connected.  To mount your cloud drive, press Start, select Network Settings, and then select the Mount Cloud Drive option.  This drive is available on /storage/cloud by default, and is accessible from ssh and from 351Files.  To mount the cloud drive over ssh use ```rclonectl mount``` to mount the drive and ```rclonectl umount``` to unmount it.
 
 > Note: Mounting the cloud drive is not persistent, you will need to select it before use.
 

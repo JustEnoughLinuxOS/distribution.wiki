@@ -56,7 +56,7 @@
 ```atari2600```</td><td>.a26 .A26 .bin .BIN .zip .ZIP .7z .7Z</td><td></td>
   </tr>
   <tr>
-    <td>Atari 5200</td><td>RA: <strong>a5200</strong>, <a href="https://docs.libretro.com/library/atari800">(atari800)</a></td><td>
+    <td>Atari 5200</td><td>RA: <strong>(a5200)</strong>, <a href="https://docs.libretro.com/library/atari800">atari800</a></td><td>
 
 ```atari5200```</td><td>.rom .ROM .xfd .XFD .atr .ATR .atx .ATX .cdm .CDM .cas .CAS .car .CAR .bin .BIN .a52 .A52 .xex .XEX .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/atari800/#bios">atari800</a></td>
   </tr>

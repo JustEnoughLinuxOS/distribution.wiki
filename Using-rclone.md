@@ -1,5 +1,3 @@
-> Note: This is an upcoming feature and only available in development builds.
-
 # Configuring Rclone in JELOS
 JELOS now supports mounting cloud volumes, and backing up and restoring save games and save states to your cloud provider.  Using Rclone is easy, however configuration must be performed manually before it will function correctly.
 

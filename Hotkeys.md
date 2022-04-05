@@ -1,5 +1,5 @@
 # RetroArch Hotkeys
-* Hotkey Enable: Select (Hold)
+* <a href=“ https://docs.libretro.com/guides/input-and-controls/#hotkey-controls”>Hotkey Enable</a>: Select (Hold)
   * Exit: Start (Press Twice)
   * Menu: X
   * Show/Hide FPS: Y

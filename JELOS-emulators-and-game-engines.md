@@ -498,12 +498,12 @@
   <tr>
     <td>Build Engine</td><td>3D Realms</td><td>SA: <a href="https://raze.zdoom.org/about"><strong>(raze)</strong></a></td><td>
 
-```build```</td><td><a href="https://351elec.de/System-Build-Engine#how-to-create-a-build-file">.build</a></td><td><a href="https://zdoom.org/wiki/Raze#Supported_games">Supported games</a></td>
+```build```</td><td><a href="https://amberelec.org/System-Build-Engine#how-to-create-a-build-file">.build</a></td><td><a href="https://zdoom.org/wiki/Raze#Supported_games">Supported games</a></td>
   </tr>
   <tr>
     <td rowspan=3>Doom</td><td rowspan=3>id Software</td><td>SA: <a href="https://github.com/coelckers/gzdoom"><strong>(gzdoom)</strong></a></td><td rowspan=3>
 
-```doom```</td><td rowspan=3><a href="https://351elec.de/System-Doom#how-to-create-a-doom-file">.doom</a></td><td rowspan=2><a href="https://zdoom.org/wiki/IWAD">IWAD</a></td>
+```doom```</td><td rowspan=3><a href="https://amberelec.org/System-Doom#how-to-create-a-doom-file">.doom</a></td><td rowspan=2><a href="https://zdoom.org/wiki/IWAD">IWAD</a></td>
   </tr>
   <tr>
     <td>SA: <a href="https://github.com/drfrag666/gzdoom">lzdoom</a></td>

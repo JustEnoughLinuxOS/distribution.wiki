@@ -187,62 +187,62 @@ SELECT+R2:    fast-forward toggle
 # Button Codes
 <table>
   <tr style="vertical-align:top">
-    <th align="left">Joypad Button</th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">Button Codes</a></th>
+    <th align="left">Joypad Button</th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></th>
   </tr>
   <tr>
-  <td colspan=2>
+  <td colspan=5>
 <strong>DIGITAL</strong></td></tr>
   <tr><td>
-A      </td><td>1  (305)</td></tr>
+A      </td><td>1  (305)</td><td>1  (305)</td><td>0  (305)</td><td>0  (305)</td></tr>
   <tr><td>
-B      </td><td>0  (304)</td></tr>
+B      </td><td>0  (304)</td><td>0  (304)</td><td>1  (304)</td><td>1  (304)</td></tr>
   <tr><td>
-X      </td><td>2  (307)</td></tr>
+X      </td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td></tr>
   <tr><td>
-Y      </td><td>3  (308)</td></tr>
+Y      </td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td></tr>
   <tr><td>
-L1     </td><td>4  (310)</td></tr>
+L1     </td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td></tr>
   <tr><td>
-L2     </td><td>6  (312)</td></tr>
+L2     </td><td>6  (312)</td><td>6  (312)</td><td>10 (312)</td><td>10 (312)</td></tr>
   <tr><td>
-L3     </td><td>11 (317)</td></tr>
+L3     </td><td>11 (317)</td><td>14 (   )</td><td>8  (317)</td><td>8  (317)</td></tr>
   <tr><td>
-R1     </td><td>5  (311)</td></tr>
+R1     </td><td>5  (311)</td><td>5  (311)</td><td>5  (311)</td><td>5  (311)</td></tr>
   <tr><td>
-R2     </td><td>7  (313)</td></tr>
+R2     </td><td>7  (313)</td><td>7  (313)</td><td>11 (313)</td><td>11 (313)</td></tr>
   <tr><td>
-R3     </td><td>12 (318)</td></tr>
+R3     </td><td>12 (318)</td><td>15 (   )</td><td>9  (318)</td><td>9  (318) Fn</td></tr>
   <tr><td>
-SELECT </td><td>8  (314)</td></tr>
+SELECT </td><td>8  (314)</td><td>12 (   )</td><td>7  (314)</td><td>7  (314)</td></tr>
   <tr><td>
-START  </td><td>9  (315)</td></tr>
+START  </td><td>9  (315)</td><td>13 (   )</td><td>6  (315)</td><td>6  (315)</td></tr>
   <tr><td>
-HOTKEY ENABLE   </td><td>10 (316)     </td></tr>
+HOTKEY ENABLE   </td><td>10 (316)     </td><td>12 (   )     </td><td>7  (314)     </td><td>7  (314)     </td></tr>
   <tr><td>
-DPAD UP         </td><td>13 (544)     </td></tr>
+DPAD UP         </td><td>13 (544)     </td><td>8  (544)     </td><td>hat(1) (16 -ve)</td><td>hat(1) (16 -ve)</td></tr>
   <tr><td>
-DPAD DOWN       </td><td>14 (545)     </td></tr>
+DPAD DOWN       </td><td>14 (545)     </td><td>9  (545)     </td><td>hat(4) (16 +ve)</td><td>hat(4) (16 +ve)</td></tr>
   <tr><td>
-DPAD LEFT       </td><td>15 (546)     </td></tr>
+DPAD LEFT       </td><td>15 (546)     </td><td>10 (546)     </td><td>hat(8) (17 -ve)</td><td>hat(8) (17 -ve)</td></tr>
   <tr><td>
-DPAD RIGHT      </td><td>16 (547)     </td></tr>
-  <tr><td colspan=2>
+DPAD RIGHT      </td><td>16 (547)     </td><td>11 (547)     </td><td>hat(2) (17 +ve)</td><td>hat(2) (17 +ve)</td></tr>
+  <tr><td colspan=5>
 <strong>ANALOG</strong></td></tr>
   <tr><td>
-LEFTANALOGLEFT   </td><td>AXIS 0 -ve</td></tr>
+LEFTANALOGLEFT   </td><td>AXIS 0 -ve</td><td>AXIS 0 -ve</td><td>AXIS 0 +ve</td><td>AXIS 0 +ve</td></tr>
   <tr><td>
-LEFTANALOGRIGHT  </td><td>AXIS 0 +ve</td></tr>
+LEFTANALOGRIGHT  </td><td>AXIS 0 +ve</td><td>AXIS 0 +ve</td><td>AXIS 0 -ve</td><td>AXIS 0 -ve</td></tr>
   <tr><td>
-LEFTANALOGUP     </td><td>AXIS 1 -ve</td></tr>
+LEFTANALOGUP     </td><td>AXIS 1 -ve</td><td>AXIS 1 -ve</td><td>AXIS 1 +ve</td><td>AXIS 1 +ve</td></tr>
   <tr><td>
-LEFTANALOGDOWN   </td><td>AXIS 1 +ve</td></tr>
+LEFTANALOGDOWN   </td><td>AXIS 1 +ve</td><td>AXIS 1 +ve</td><td>AXIS 1 -ve</td><td>AXIS 1 -ve</td></tr>
   <tr><td>
-RIGHTANALOGLEFT  </td><td>AXIS 2 -ve</td></tr>
+RIGHTANALOGLEFT  </td><td>AXIS 2 -ve</td><td>AXIS 2 -ve</td><td>AXIS 2 -ve</td><td></td></tr>
   <tr><td>
-RIGHTANALOGRIGHT </td><td>AXIS 2 +ve</td></tr>
+RIGHTANALOGRIGHT </td><td>AXIS 2 +ve</td><td>AXIS 2 +ve</td><td>AXIS 2 +ve</td><td></td></tr>
   <tr><td>
-RIGHTANALOGUP    </td><td>AXIS 3 -ve</td></tr>
+RIGHTANALOGUP    </td><td>AXIS 3 -ve</td><td>AXIS 3 -ve</td><td>AXIS 3 -ve</td><td></td></tr>
   <tr><td>
-RIGHTANALOGDOWN  </td><td>AXIS 3 +ve</td>
+RIGHTANALOGDOWN  </td><td>AXIS 3 +ve</td>td>AXIS 3 +ve</td>td>AXIS 3 +ve</td><td></td>
   </tr>
 </table>

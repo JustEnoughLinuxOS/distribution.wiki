@@ -190,8 +190,8 @@ SELECT+R2:    fast-forward toggle
     <th align="left">Joypad Button</th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></th><th align="left"><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></th>
   </tr>
   <tr>
-  <td colspan=5>
-<strong>DIGITAL</strong></td></tr>
+  <td>
+<strong>DIGITAL</strong></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></td></tr>
   <tr><td>
 A      </td><td>1  (305)</td><td>1  (305)</td><td>0  (305)</td><td>0  (305)</td></tr>
   <tr><td>
@@ -243,6 +243,6 @@ RIGHTANALOGRIGHT </td><td>AXIS 2 +ve</td><td>AXIS 2 +ve</td><td>AXIS 2 +ve</td><
   <tr><td>
 RIGHTANALOGUP    </td><td>AXIS 3 -ve</td><td>AXIS 3 -ve</td><td>AXIS 3 -ve</td><td></td></tr>
   <tr><td>
-RIGHTANALOGDOWN  </td><td>AXIS 3 +ve</td>td>AXIS 3 +ve</td>td>AXIS 3 +ve</td><td></td>
+RIGHTANALOGDOWN  </td><td>AXIS 3 +ve</td><td>AXIS 3 +ve</td><td>AXIS 3 +ve</td><td></td>
   </tr>
 </table>

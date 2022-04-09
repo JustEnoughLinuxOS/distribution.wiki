@@ -226,8 +226,8 @@ DPAD DOWN       </td><td>14 (545)     </td><td>9  (545)     </td><td>hat(4) (16 
 DPAD LEFT       </td><td>15 (546)     </td><td>10 (546)     </td><td>hat(8) (17 -ve)</td><td>hat(8) (17 -ve)</td></tr>
   <tr><td>
 DPAD RIGHT      </td><td>16 (547)     </td><td>11 (547)     </td><td>hat(2) (17 +ve)</td><td>hat(2) (17 +ve)</td></tr>
-  <tr><td colspan=5>
-<strong>ANALOG</strong></td></tr>
+  <tr><td>
+<strong>ANALOG</strong></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></td></tr>
   <tr><td>
 LEFTANALOGLEFT   </td><td>AXIS 0 -ve</td><td>AXIS 0 -ve</td><td>AXIS 0 +ve</td><td>AXIS 0 +ve</td></tr>
   <tr><td>

@@ -187,7 +187,7 @@ SELECT+R2:    fast-forward toggle
 # Button Codes
 <table>
   <tr style="vertical-align:top">
-    <th align="left">Joypad Button</th><th align="left" rowspan=4>Button Codes</th>
+    <th align="left">Joypad Button</th><th align="left" colspan=4>Button Codes</th>
   </tr>
   <tr>
   <td>

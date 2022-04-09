@@ -193,31 +193,31 @@ SELECT+R2:    fast-forward toggle
   <td>
 <strong>DIGITAL</strong></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></td><td><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></td></tr>
   <tr><td>
-A      </td><td>1  (305)</td><td>1  (305)</td><td>0  (305)</td><td>0  (305)</td></tr>
+A (EAST)      </td><td>1  (305)</td><td>1  (305)</td><td>0  (305)</td><td>0  (305)</td></tr>
   <tr><td>
-B      </td><td>0  (304)</td><td>0  (304)</td><td>1  (304)</td><td>1  (304)</td></tr>
+B (SOUTH)     </td><td>0  (304)</td><td>0  (304)</td><td>1  (304)</td><td>1  (304)</td></tr>
   <tr><td>
-X      </td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td></tr>
+X (NORTH)     </td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td></tr>
   <tr><td>
-Y      </td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td></tr>
+Y (WEST)      </td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td></tr>
   <tr><td>
 L1     </td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td></tr>
   <tr><td>
 L2     </td><td>6  (312)</td><td>6  (312)</td><td>10 (312)</td><td>10 (312)</td></tr>
   <tr><td>
-L3     </td><td>11 (317)</td><td>14 (   )</td><td>8  (317)</td><td>8  (317)</td></tr>
+L3     </td><td>11 (317)</td><td>14 (706)</td><td>8  (317)</td><td>8  (317)</td></tr>
   <tr><td>
 R1     </td><td>5  (311)</td><td>5  (311)</td><td>5  (311)</td><td>5  (311)</td></tr>
   <tr><td>
 R2     </td><td>7  (313)</td><td>7  (313)</td><td>11 (313)</td><td>11 (313)</td></tr>
   <tr><td>
-R3     </td><td>12 (318)</td><td>15 (   )</td><td>9  (318)</td><td>9  (318) Fn</td></tr>
+R3     </td><td>12 (318)</td><td>15 (707)</td><td>9  (318)</td><td>9  (318) Fn</td></tr>
   <tr><td>
-SELECT </td><td>8  (314)</td><td>12 (   )</td><td>7  (314)</td><td>7  (314)</td></tr>
+SELECT </td><td>8  (314)</td><td>12 (704)</td><td>7  (314)</td><td>7  (314)</td></tr>
   <tr><td>
-START  </td><td>9  (315)</td><td>13 (   )</td><td>6  (315)</td><td>6  (315)</td></tr>
+START  </td><td>9  (315)</td><td>13 (705)</td><td>6  (315)</td><td>6  (315)</td></tr>
   <tr><td>
-HOTKEY ENABLE   </td><td>10 (316)     </td><td>12 (   )     </td><td>7  (314)     </td><td>7  (314)     </td></tr>
+HOTKEY ENABLE   </td><td>10 (316)     </td><td>12 (704)     </td><td>7  (314)     </td><td>7  (314)     </td></tr>
   <tr><td>
 DPAD UP         </td><td>13 (544)     </td><td>8  (544)     </td><td>hat(1) (16 -ve)</td><td>hat(1) (16 -ve)</td></tr>
   <tr><td>

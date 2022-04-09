@@ -199,7 +199,7 @@ B (SOUTH)     </td><td>0  (304)</td><td>0  (304)</td><td>1  (304)</td><td>1  (30
   <tr><td>
 X (NORTH)     </td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td></tr>
   <tr><td>
-Y (WEST)      </td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td></tr>
+Y (WEST)      </td><td>3  (308)</td><td>3  (308)</td><td>3  (308)</td><td>3  (306)</td></tr>
   <tr><td>
 L1     </td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td></tr>
   <tr><td>

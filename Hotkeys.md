@@ -204,56 +204,56 @@ to see interactive keymap
   <td>
 <strong>DIGITAL</strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></strong></td></tr>
   <tr><td>
-A (EAST)      </td><td>1    (305 BTN_EAST)</td><td>1  (305)</td><td>0  (305)</td><td>0  (305)</td></tr>
+A (EAST)      </td><td><strong>1</strong>  (305 BTN_EAST)</td><td><strong>1</strong>  (305)</td><td><strong>0</strong>  (305)</td><td><strong>0</strong>  (305)</td></tr>
   <tr><td>
-B (SOUTH)     </td><td>0    (304 BTN_SOUTH)</td><td>0  (304)</td><td>1  (304)</td><td>1  (304)</td></tr>
+B (SOUTH)     </td><td><strong>0</strong>  (304 BTN_SOUTH)</td><td><strong>0</strong>  (304)</td><td><strong>1</strong>  (304)</td><td><strong>1</strong>  (304)</td></tr>
   <tr><td>
-X (NORTH)     </td><td>2    (307 BTN_NORTH)</td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td></tr>
+X (NORTH)     </td><td><strong>2</strong>  (307 BTN_NORTH)</td><td><strong>2</strong>  (307)</td><td><strong>2</strong>  (307)</td><td><strong>2</strong>  (307)</td></tr>
   <tr><td>
-Y (WEST)      </td><td>3    (308 BTN_WEST)</td><td>3  (308)</td><td>3  (308)</td><td>3  (306)</td></tr>
+Y (WEST)      </td><td><strong>3</strong>  (308 BTN_WEST)</td><td><strong>3</strong>  (308)</td><td><strong>3</strong>  (308)</td><td><strong>3</strong>  (306)</td></tr>
   <tr><td>
-L1     </td><td>4    (310 BTN_TL)</td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td></tr>
+L1     </td><td><strong>4</strong>  (310 BTN_TL)</td><td><strong>4</strong>  (310)</td><td><strong>4</strong>  (310)</td><td><strong>4</strong>  (310)</td></tr>
   <tr><td>
-L2     </td><td>6    (312 BTN_TL2)</td><td>6  (312)</td><td>10 (312)</td><td>10 (312)</td></tr>
+L2     </td><td><strong>6</strong>  (312 BTN_TL2)</td><td><strong>6</strong>  (312)</td><td><strong>10</strong> (312)</td><td><strong>10</strong> (312)</td></tr>
   <tr><td>
-L3     </td><td>11   (317 BTN_THUMBL)</td><td>14 (706)</td><td>8  (317)</td><td>8  (317)</td></tr>
+L3     </td><td><strong>11</strong> (317 BTN_THUMBL)</td><td><strong>14</strong> (706)</td><td><strong>8</strong>  (317)</td><td><strong>8</strong>  (317)</td></tr>
   <tr><td>
-R1     </td><td>5    (311 BTN_TR)</td><td>5  (311)</td><td>5  (311)</td><td>5  (311)</td></tr>
+R1     </td><td><strong>5</strong>  (311 BTN_TR)</td><td><strong>5</strong>  (311)</td><td><strong>5</strong>  (311)</td><td><strong>5</strong>  (311)</td></tr>
   <tr><td>
-R2     </td><td>7    (313 BTN_TR2)</td><td>7  (313)</td><td>11 (313)</td><td>11 (313)</td></tr>
+R2     </td><td><strong>7</strong>  (313 BTN_TR2)</td><td><strong>7</strong>  (313)</td><td><strong>11</strong> (313)</td><td><strong>11</strong> (313)</td></tr>
   <tr><td>
-R3     </td><td>12   (318 BTN_THUMBR)</td><td>15 (707)</td><td>9  (318)</td><td>9  (318) Fn</td></tr>
+R3     </td><td><strong>12</strong> (318 BTN_THUMBR)</td><td><strong>15</strong> (707)</td><td><strong>9</strong>  (318)</td><td><strong>9</strong>  (318) Fn</td></tr>
   <tr><td>
-SELECT </td><td>8    (314 BTN_SELECT)</td><td>12 (704)</td><td>7  (314)</td><td>7  (314)</td></tr>
+SELECT </td><td><strong>8</strong>  (314 BTN_SELECT)</td><td><strong>12</strong> (704)</td><td><strong>7</strong>  (314)</td><td><strong>7</strong>  (314)</td></tr>
   <tr><td>
-START  </td><td>9    (315 BTN_START)</td><td>13 (705)</td><td>6  (315)</td><td>6  (315)</td></tr>
+START  </td><td><strong>9</strong>  (315 BTN_START)</td><td><strong>13</strong> (705)</td><td><strong>6</strong>  (315)</td><td><strong>6</strong>  (315)</td></tr>
   <tr><td>
-HOTKEY ENABLE   </td><td>10   (316)     </td><td>12 (704)     </td><td>7  (314)     </td><td>7  (314)     </td></tr>
+HOTKEY ENABLE   </td><td><strong>10</strong> (316)     </td><td><strong><strong>12</strong> (704)     </td><td><strong>7</strong>  (314)     </td><td><strong>7</strong>  (314)     </td></tr>
   <tr><td>
-DPAD UP         </td><td>13   (544 BTN_DPAD_UP)     </td><td>8  (544)     </td><td>hat(1) (16 -ve)</td><td>hat(1) (16 -ve)</td></tr>
+DPAD UP         </td><td><strong>13</strong> (544 BTN_DPAD_UP)     </td><td><strong>8</strong>  (544)     </td><td><strong>hat(1)</strong> (16 -ve)</td><td><strong>hat(1)</strong> (16 -ve)</td></tr>
   <tr><td>
-DPAD DOWN       </td><td>14   (545 BTN_DPAD_DOWN)     </td><td>9  (545)     </td><td>hat(4) (16 +ve)</td><td>hat(4) (16 +ve)</td></tr>
+DPAD DOWN       </td><td><strong>14</strong> (545 BTN_DPAD_DOWN)     </td><td><strong>9</strong>  (545)     </td><td><strong>hat(4)</strong> (16 +ve)</td><td><strong>hat(4)</strong> (16 +ve)</td></tr>
   <tr><td>
-DPAD LEFT       </td><td>15   (546 BTN_DPAD_LEFT)     </td><td>10 (546)     </td><td>hat(8) (17 -ve)</td><td>hat(8) (17 -ve)</td></tr>
+DPAD LEFT       </td><td><strong>15</strong> (546 BTN_DPAD_LEFT)     </td><td><strong>10</strong> (546)     </td><td><strong>hat(8)</strong> (17 -ve)</td><td><strong>hat(8)</strong> (17 -ve)</td></tr>
   <tr><td>
-DPAD RIGHT      </td><td>16   (547 BTN_DPAD_RIGHT)     </td><td>11 (547)     </td><td>hat(2) (17 +ve)</td><td>hat(2) (17 +ve)</td></tr>
+DPAD RIGHT      </td><td><strong>16</strong> (547 BTN_DPAD_RIGHT)     </td><td><strong>11</strong> (547)     </td><td><strong>hat(2)</strong> (17 +ve)</td><td><strong>hat(2)</strong> (17 +ve)</td></tr>
   <tr><td>
 <strong>ANALOG</strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></strong></td></tr>
   <tr><td>
-LEFTANALOGLEFT   </td><td>AXIS 0 -ve (ABS_X)</td><td>AXIS 0 -ve</td><td>AXIS 0 +ve</td><td>AXIS 0 +ve</td></tr>
+LEFTANALOGLEFT   </td><td><strong>AXIS 0 -ve</strong> (ABS_X)</td><td><strong>AXIS 0 -ve</strong></td><td><strong>AXIS 0 +ve</strong></td><td><strong>AXIS 0 +ve</strong></td></tr>
   <tr><td>
-LEFTANALOGRIGHT  </td><td>AXIS 0 +ve (ABS_X)</td><td>AXIS 0 +ve</td><td>AXIS 0 -ve</td><td>AXIS 0 -ve</td></tr>
+LEFTANALOGRIGHT  </td><td><strong>AXIS 0 +ve</strong> (ABS_X)</td><td><strong>AXIS 0 +ve</strong></td><td><strong>AXIS 0 -ve</strong></td><td><strong>AXIS 0 -ve</strong></td></tr>
   <tr><td>
-LEFTANALOGUP     </td><td>AXIS 1 -ve (ABS_Y)</td><td>AXIS 1 -ve</td><td>AXIS 1 +ve</td><td>AXIS 1 +ve</td></tr>
+LEFTANALOGUP     </td><td><strong>AXIS 1 -ve</strong> (ABS_Y)</td><td><strong>AXIS 1 -ve</strong></td><td><strong>AXIS 1 +ve</strong></td><td><strong>AXIS 1 +ve</strong></td></tr>
   <tr><td>
-LEFTANALOGDOWN   </td><td>AXIS 1 +ve (ABS_Y)</td><td>AXIS 1 +ve</td><td>AXIS 1 -ve</td><td>AXIS 1 -ve</td></tr>
+LEFTANALOGDOWN   </td><td><strong>AXIS 1 +ve</strong> (ABS_Y)</td><td><strong>AXIS 1 +ve</strong></td><td><strong>AXIS 1 -ve</strong></td><td><strong>AXIS 1 -ve</strong></td></tr>
   <tr><td>
-RIGHTANALOGLEFT  </td><td>AXIS 2 -ve (ABS_RX)</td><td>AXIS 2 -ve</td><td>AXIS 2 -ve</td><td></td></tr>
+RIGHTANALOGLEFT  </td><td><strong>AXIS 2 -ve</strong> (ABS_RX)</td><td><strong>AXIS 2 -ve</strong></td><td<strong>>AXIS 2 -ve</strong></td><td></td></tr>
   <tr><td>
-RIGHTANALOGRIGHT </td><td>AXIS 2 +ve (ABS_RX)</td><td>AXIS 2 +ve</td><td>AXIS 2 +ve</td><td></td></tr>
+RIGHTANALOGRIGHT </td><td><strong>AXIS 2 +ve</strong> (ABS_RX)</td><td><strong>AXIS 2 +ve</strong></td><td><strong>AXIS 2 +ve</strong></td><td></td></tr>
   <tr><td>
-RIGHTANALOGUP    </td><td>AXIS 3 -ve (ABS_RY)</td><td>AXIS 3 -ve</td><td>AXIS 3 -ve</td><td></td></tr>
+RIGHTANALOGUP    </td><td><strong>AXIS 3 -ve</strong> (ABS_RY)</td><td><strong>AXIS 3 -ve</strong></td><td><strong>AXIS 3 -ve</strong></td><td></td></tr>
   <tr><td>
-RIGHTANALOGDOWN  </td><td>AXIS 3 +ve (ABS_RY)</td><td>AXIS 3 +ve</td><td>AXIS 3 +ve</td><td></td>
+RIGHTANALOGDOWN  </td><td><strong>AXIS 3 +ve</strong> (ABS_RY)</td><td><strong>AXIS 3 +ve</strong></td><td><strong>AXIS 3 +ve</strong></td><td></td>
   </tr>
 </table>

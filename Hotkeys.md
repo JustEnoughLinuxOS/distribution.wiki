@@ -208,9 +208,9 @@ A (EAST)      </td><td><strong>1</strong>  (305 BTN_EAST)</td><td><strong>1</str
   <tr><td>
 B (SOUTH)     </td><td><strong>0</strong>  (304 BTN_SOUTH)</td><td><strong>0</strong>  (304 BTN_SOUTH)</td><td><strong>1</strong>  (304 BTN_SOUTH)</td><td><strong>1</strong>  (304 BTN_SOUTH)</td></tr>
   <tr><td>
-X (NORTH)     </td><td><strong>2</strong>  (307 BTN_NORTH)</td><td><strong>2</strong>  (306)</td><td><strong>2</strong>  (306 BTN_C)</td><td><strong>2</strong>  (307)</td></tr>
+X (NORTH)     </td><td><strong>2</strong>  (307 BTN_NORTH)</td><td><strong>2</strong>  (307 BTN_NORTH)</td><td><strong>2</strong>  (307)</td><td><strong>2</strong>  (306 BTN_C)</td></tr>
   <tr><td>
-Y (WEST)      </td><td><strong>3</strong>  (308 BTN_WEST)</td><td><strong>3</strong>  (308)</td><td><strong>3</strong>  (307 BTN_NORTH)</td><td><strong>3</strong>  (306)</td></tr>
+Y (WEST)      </td><td><strong>3</strong>  (308 BTN_WEST)</td><td><strong>3</strong>  (308 BTN_WEST)</td><td><strong>3</strong>  (308)</td><td><strong>3</strong>  (307 BTN_NORTH)</td></tr>
   <tr><td>
 L1     </td><td><strong>4</strong>  (310 BTN_TL)</td><td><strong>4</strong>  (310 BTN_TL)</td><td><strong>4</strong>  (310 BTN_TL)</td><td><strong>4</strong>  (310 BTN_TL)</td></tr>
   <tr><td>

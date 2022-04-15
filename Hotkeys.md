@@ -204,31 +204,31 @@ to see interactive keymap
   <td>
 <strong>DIGITAL</strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></strong></td></tr>
   <tr><td>
-A (EAST)      </td><td><strong>1</strong>  (305 BTN_EAST)</td><td><strong>1</strong>  (305)</td><td><strong>0</strong>  (305)</td><td><strong>0</strong>  (305)</td></tr>
+A (EAST)      </td><td><strong>1</strong>  (305 BTN_EAST)</td><td><strong>1</strong>  (305 BTN_EAST)</td><td><strong>0</strong>  (305 BTN_EAST)</td><td><strong>0</strong>  (305 BTN_EAST)</td></tr>
   <tr><td>
-B (SOUTH)     </td><td><strong>0</strong>  (304 BTN_SOUTH)</td><td><strong>0</strong>  (304)</td><td><strong>1</strong>  (304)</td><td><strong>1</strong>  (304)</td></tr>
+B (SOUTH)     </td><td><strong>0</strong>  (304 BTN_SOUTH)</td><td><strong>0</strong>  (304 BTN_SOUTH)</td><td><strong>1</strong>  (304 BTN_SOUTH)</td><td><strong>1</strong>  (304 BTN_SOUTH)</td></tr>
   <tr><td>
-X (NORTH)     </td><td><strong>2</strong>  (307 BTN_NORTH)</td><td><strong>2</strong>  (307)</td><td><strong>2</strong>  (307)</td><td><strong>2</strong>  (307)</td></tr>
+X (NORTH)     </td><td><strong>2</strong>  (307 BTN_NORTH)</td><td><strong>2</strong>  (306)</td><td><strong>2</strong>  (306 BTN_C)</td><td><strong>2</strong>  (307)</td></tr>
   <tr><td>
-Y (WEST)      </td><td><strong>3</strong>  (308 BTN_WEST)</td><td><strong>3</strong>  (308)</td><td><strong>3</strong>  (308)</td><td><strong>3</strong>  (306)</td></tr>
+Y (WEST)      </td><td><strong>3</strong>  (308 BTN_WEST)</td><td><strong>3</strong>  (308)</td><td><strong>3</strong>  (307 BTN_NORTH)</td><td><strong>3</strong>  (306)</td></tr>
   <tr><td>
-L1     </td><td><strong>4</strong>  (310 BTN_TL)</td><td><strong>4</strong>  (310)</td><td><strong>4</strong>  (310)</td><td><strong>4</strong>  (310)</td></tr>
+L1     </td><td><strong>4</strong>  (310 BTN_TL)</td><td><strong>4</strong>  (310 BTN_TL)</td><td><strong>4</strong>  (310 BTN_TL)</td><td><strong>4</strong>  (310 BTN_TL)</td></tr>
   <tr><td>
-L2     </td><td><strong>6</strong>  (312 BTN_TL2)</td><td><strong>6</strong>  (312)</td><td><strong>10</strong> (312)</td><td><strong>10</strong> (312)</td></tr>
+L2     </td><td><strong>6</strong>  (312 BTN_TL2)</td><td><strong>6</strong>  (312 BTN_TL2)</td><td><strong>10</strong> (312 BTN_TL2)</td><td><strong>10</strong> (312 BTN_TL2)</td></tr>
   <tr><td>
-L3     </td><td><strong>11</strong> (317 BTN_THUMBL)</td><td><strong>14</strong> (706)</td><td><strong>8</strong>  (317)</td><td><strong>8</strong>  (317)</td></tr>
+L3     </td><td><strong>11</strong> (317 BTN_THUMBL)</td><td><strong>14</strong> (706 BTN_TRIGGER_HAPPY3)</td><td><strong>8</strong>  (317 BTN_THUMBL)</td><td><strong>8</strong>  (317BTN_THUMBL)</td></tr>
   <tr><td>
-R1     </td><td><strong>5</strong>  (311 BTN_TR)</td><td><strong>5</strong>  (311)</td><td><strong>5</strong>  (311)</td><td><strong>5</strong>  (311)</td></tr>
+R1     </td><td><strong>5</strong>  (311 BTN_TR)</td><td><strong>5</strong>  (311 BTN_TR)</td><td><strong>5</strong>  (311 BTN_TR)</td><td><strong>5</strong>  (311 BTN_TR)</td></tr>
   <tr><td>
-R2     </td><td><strong>7</strong>  (313 BTN_TR2)</td><td><strong>7</strong>  (313)</td><td><strong>11</strong> (313)</td><td><strong>11</strong> (313)</td></tr>
+R2     </td><td><strong>7</strong>  (313 BTN_TR2)</td><td><strong>7</strong>  (313 BTN_TR2)</td><td><strong>11</strong> (313 BTN_TR2)</td><td><strong>11</strong> (313 BTN_TR2)</td></tr>
   <tr><td>
-R3     </td><td><strong>12</strong> (318 BTN_THUMBR)</td><td><strong>15</strong> (707)</td><td><strong>9</strong>  (318)</td><td><strong>9</strong>  (318) Fn</td></tr>
+R3     </td><td><strong>12</strong> (318 BTN_THUMBR)</td><td><strong>15</strong> (707 BTN_TRIGGER_HAPPY4)</td><td><strong>9</strong>  (318 BTN_THUMBR)</td><td><strong>9</strong>  (???) Fn</td></tr>
   <tr><td>
-SELECT </td><td><strong>8</strong>  (314 BTN_SELECT)</td><td><strong>12</strong> (704)</td><td><strong>7</strong>  (314)</td><td><strong>7</strong>  (314)</td></tr>
+SELECT </td><td><strong>8</strong>  (314 BTN_SELECT)</td><td><strong>12</strong> (704 BTN_TRIGGER_HAPPY1)</td><td><strong>7</strong>  (314 BTN_SELECT)</td><td><strong>7</strong>  (314 BTN_SELECT)</td></tr>
   <tr><td>
-START  </td><td><strong>9</strong>  (315 BTN_START)</td><td><strong>13</strong> (705)</td><td><strong>6</strong>  (315)</td><td><strong>6</strong>  (315)</td></tr>
+START  </td><td><strong>9</strong>  (315 BTN_START)</td><td><strong>13</strong> (705 BTN_TRIGGER_HAPPY2)</td><td><strong>6</strong>  (315 BTN_START)</td><td><strong>6</strong>  (315 BTN_START)</td></tr>
   <tr><td>
-HOTKEY ENABLE   </td><td><strong>10</strong> (316)     </td><td><strong><strong>12</strong> (704)     </td><td><strong>7</strong>  (314)     </td><td><strong>7</strong>  (314)     </td></tr>
+HOTKEY ENABLE   </td><td><strong>10</strong> (316)     </td><td><strong><strong>12</strong> (704 BTN_TRIGGER_HAPPY1)     </td><td><strong>7</strong>  (314 BTN_SELECT)     </td><td><strong>7</strong>  (314 BTN_SELECT)     </td></tr>
   <tr><td>
 DPAD UP         </td><td><strong>13</strong> (544 BTN_DPAD_UP)     </td><td><strong>8</strong>  (544)     </td><td><strong>hat(1)</strong> (16 -ve)</td><td><strong>hat(1)</strong> (16 -ve)</td></tr>
   <tr><td>
@@ -248,7 +248,7 @@ LEFTANALOGUP     </td><td><strong>AXIS 1 -ve</strong> (ABS_Y)</td><td><strong>AX
   <tr><td>
 LEFTANALOGDOWN   </td><td><strong>AXIS 1 +ve</strong> (ABS_Y)</td><td><strong>AXIS 1 +ve</strong></td><td><strong>AXIS 1 -ve</strong></td><td><strong>AXIS 1 -ve</strong></td></tr>
   <tr><td>
-RIGHTANALOGLEFT  </td><td><strong>AXIS 2 -ve</strong> (ABS_RX)</td><td><strong>AXIS 2 -ve</strong></td><td<strong>>AXIS 2 -ve</strong></td><td></td></tr>
+RIGHTANALOGLEFT  </td><td><strong>AXIS 2 -ve</strong> (ABS_RX)</td><td><strong>AXIS 2 -ve</strong></td><td><strong>AXIS 2 -ve</strong></td><td></td></tr>
   <tr><td>
 RIGHTANALOGRIGHT </td><td><strong>AXIS 2 +ve</strong> (ABS_RX)</td><td><strong>AXIS 2 +ve</strong></td><td><strong>AXIS 2 +ve</strong></td><td></td></tr>
   <tr><td>

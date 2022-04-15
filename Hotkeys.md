@@ -204,39 +204,39 @@ to see interactive keymap
   <td>
 <strong>DIGITAL</strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></strong></td></tr>
   <tr><td>
-A (EAST)      </td><td>1  (305 BTN_EAST)</td><td>1  (305)</td><td>0  (305)</td><td>0  (305)</td></tr>
+A (EAST)      </td><td>1    (305 BTN_EAST)</td><td>1  (305)</td><td>0  (305)</td><td>0  (305)</td></tr>
   <tr><td>
-B (SOUTH)     </td><td>0  (304 BTN_SOUTH)</td><td>0  (304)</td><td>1  (304)</td><td>1  (304)</td></tr>
+B (SOUTH)     </td><td>0    (304 BTN_SOUTH)</td><td>0  (304)</td><td>1  (304)</td><td>1  (304)</td></tr>
   <tr><td>
-X (NORTH)     </td><td>2  (307 BTN_NORTH)</td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td></tr>
+X (NORTH)     </td><td>2    (307 BTN_NORTH)</td><td>2  (307)</td><td>2  (307)</td><td>2  (307)</td></tr>
   <tr><td>
-Y (WEST)      </td><td>3  (308 BTN_WEST)</td><td>3  (308)</td><td>3  (308)</td><td>3  (306)</td></tr>
+Y (WEST)      </td><td>3    (308 BTN_WEST)</td><td>3  (308)</td><td>3  (308)</td><td>3  (306)</td></tr>
   <tr><td>
-L1     </td><td>4  (310 BTN_TL)</td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td></tr>
+L1     </td><td>4    (310 BTN_TL)</td><td>4  (310)</td><td>4  (310)</td><td>4  (310)</td></tr>
   <tr><td>
-L2     </td><td>6  (312 BTN_TL2)</td><td>6  (312)</td><td>10 (312)</td><td>10 (312)</td></tr>
+L2     </td><td>6    (312 BTN_TL2)</td><td>6  (312)</td><td>10 (312)</td><td>10 (312)</td></tr>
   <tr><td>
-L3     </td><td>11 (317 BTN_THUMBL)</td><td>14 (706)</td><td>8  (317)</td><td>8  (317)</td></tr>
+L3     </td><td>11   (317 BTN_THUMBL)</td><td>14 (706)</td><td>8  (317)</td><td>8  (317)</td></tr>
   <tr><td>
-R1     </td><td>5  (311 BTN_TR)</td><td>5  (311)</td><td>5  (311)</td><td>5  (311)</td></tr>
+R1     </td><td>5    (311 BTN_TR)</td><td>5  (311)</td><td>5  (311)</td><td>5  (311)</td></tr>
   <tr><td>
-R2     </td><td>7  (313 BTN_TR2)</td><td>7  (313)</td><td>11 (313)</td><td>11 (313)</td></tr>
+R2     </td><td>7    (313 BTN_TR2)</td><td>7  (313)</td><td>11 (313)</td><td>11 (313)</td></tr>
   <tr><td>
-R3     </td><td>12 (318 BTN_THUMBR)</td><td>15 (707)</td><td>9  (318)</td><td>9  (318) Fn</td></tr>
+R3     </td><td>12   (318 BTN_THUMBR)</td><td>15 (707)</td><td>9  (318)</td><td>9  (318) Fn</td></tr>
   <tr><td>
-SELECT </td><td>8  (314 BTN_SELECT)</td><td>12 (704)</td><td>7  (314)</td><td>7  (314)</td></tr>
+SELECT </td><td>8    (314 BTN_SELECT)</td><td>12 (704)</td><td>7  (314)</td><td>7  (314)</td></tr>
   <tr><td>
-START  </td><td>9  (315 BTN_START)</td><td>13 (705)</td><td>6  (315)</td><td>6  (315)</td></tr>
+START  </td><td>9    (315 BTN_START)</td><td>13 (705)</td><td>6  (315)</td><td>6  (315)</td></tr>
   <tr><td>
-HOTKEY ENABLE   </td><td>10 (316)     </td><td>12 (704)     </td><td>7  (314)     </td><td>7  (314)     </td></tr>
+HOTKEY ENABLE   </td><td>10   (316)     </td><td>12 (704)     </td><td>7  (314)     </td><td>7  (314)     </td></tr>
   <tr><td>
-DPAD UP         </td><td>13 (544 BTN_DPAD_UP)     </td><td>8  (544)     </td><td>hat(1) (16 -ve)</td><td>hat(1) (16 -ve)</td></tr>
+DPAD UP         </td><td>13   (544 BTN_DPAD_UP)     </td><td>8  (544)     </td><td>hat(1) (16 -ve)</td><td>hat(1) (16 -ve)</td></tr>
   <tr><td>
-DPAD DOWN       </td><td>14 (545 BTN_DPAD_DOWN)     </td><td>9  (545)     </td><td>hat(4) (16 +ve)</td><td>hat(4) (16 +ve)</td></tr>
+DPAD DOWN       </td><td>14   (545 BTN_DPAD_DOWN)     </td><td>9  (545)     </td><td>hat(4) (16 +ve)</td><td>hat(4) (16 +ve)</td></tr>
   <tr><td>
-DPAD LEFT       </td><td>15 (546 BTN_DPAD_LEFT)     </td><td>10 (546)     </td><td>hat(8) (17 -ve)</td><td>hat(8) (17 -ve)</td></tr>
+DPAD LEFT       </td><td>15   (546 BTN_DPAD_LEFT)     </td><td>10 (546)     </td><td>hat(8) (17 -ve)</td><td>hat(8) (17 -ve)</td></tr>
   <tr><td>
-DPAD RIGHT      </td><td>16 (547 BTN_DPAD_RIGHT)     </td><td>11 (547)     </td><td>hat(2) (17 +ve)</td><td>hat(2) (17 +ve)</td></tr>
+DPAD RIGHT      </td><td>16   (547 BTN_DPAD_RIGHT)     </td><td>11 (547)     </td><td>hat(2) (17 +ve)</td><td>hat(2) (17 +ve)</td></tr>
   <tr><td>
 <strong>ANALOG</strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L63">RG552</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L33">RG351MP</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351P/M</a></strong></td><td><strong><a href="https://github.com/JustEnoughLinuxOS/distribution/blob/5ae14a65cc446c1e6f7083ac47adeafc806134a6/packages/ui/emulationstation/config/es_input.cfg#L6">RG351V</a></strong></td></tr>
   <tr><td>

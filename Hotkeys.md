@@ -228,7 +228,7 @@ SELECT </td><td><strong>8</strong>  (314 BTN_SELECT)</td><td><strong>12</strong>
   <tr><td>
 START  </td><td><strong>9</strong>  (315 BTN_START)</td><td><strong>13</strong> (705 BTN_TRIGGER_HAPPY2)</td><td><strong>6</strong>  (315 BTN_START)</td><td><strong>6</strong>  (315 BTN_START)</td></tr>
   <tr><td>
-HOTKEY ENABLE   </td><td><strong>10</strong> (316)     </td><td><strong><strong>12</strong> (704 BTN_TRIGGER_HAPPY1)     </td><td><strong>7</strong>  (314 BTN_SELECT)     </td><td><strong>7</strong>  (314 BTN_SELECT)     </td></tr>
+HOTKEY ENABLE   </td><td><strong>10</strong> (316)     </td><td><strong>12</strong> (704 BTN_TRIGGER_HAPPY1)     </td><td><strong>7</strong>  (314 BTN_SELECT)     </td><td><strong>7</strong>  (314 BTN_SELECT)     </td></tr>
   <tr><td>
 DPAD UP         </td><td><strong>13</strong> (544 BTN_DPAD_UP)     </td><td><strong>8</strong>  (544 BTN_DPAD_UP)     </td><td><strong>hat(1)</strong> (16 -ve)</td><td><strong>hat(1)</strong> (16 -ve)</td></tr>
   <tr><td>

@@ -10,13 +10,14 @@ At JELOS we have been able to keep our expenses low by repurposing hardware and 
 | Item | Name | Qty | Cost | Period |
 |----|----|----|----|----|
 | Domain | jelos.org | 1| $12 | Annually |
+| Email | jelos.org | 1 | $11 | Annually |
 | Build Nodes | Trillian and Marvin| 2 | $0	| |
 | Project Hosting | GitHub | 1 | $0 | |
 | Target Devices | Manufacturer | N/A | N/A	| As Needed |
-| Total Spend | | | $12 | Annual |
+| Total Spend | | | $23 | Annual |
 				
 ## Build Infrastructure
-The JELOS build infrastructure is comprised of two nodes.  Marvin operates as the primary build node for GitHub actions. This is the node we use to build and push development and stable releases to GitHub.  Trillian is the primary development host, and it also serves as a backup for Marvin.  Build node specs can be found in the following table:
+The JELOS build infrastructure is comprised of two nodes.  Marvin operates as the primary build node for GitHub actions. This is the node we use to build and push development and stable releases to GitHub.  Trillian is the primary development host, and it also serves as a backup for Marvin.  Build node specs can be found in the table below:
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|

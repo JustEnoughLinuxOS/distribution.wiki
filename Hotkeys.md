@@ -37,6 +37,7 @@ BUTTON 3      x
 MOVEMENT      d-pad or left-analog
 QUIT          select+start
 ```
+saved in /storage/.config/game/configs/hypseus/hypinput.ini
 </td>
   </tr>
   <tr>

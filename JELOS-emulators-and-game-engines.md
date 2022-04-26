@@ -17,10 +17,10 @@
   <tr>
     <td rowspan=2 valign="top">Daphne</td><td rowspan=2 valign="top">Various</td><td>RA: <a href="https://github.com/libretro/daphne">daphne</a></td><td rowspan=2>
 
-```daphne```</td><td rowspan=2 valign="top">.daphne .DAPHNE</td><td rowspan="2"><a href="https://github.com/libretro/daphne#game-compatibility-at-initial-commit">daphne</a></td>
+```daphne```</td><td valign="top">.daphne .DAPHNE</td><td rowspan="2"><a href="https://github.com/libretro/daphne#game-compatibility-at-initial-commit">daphne</a></td>
   </tr>
   <tr>
-    <td>SA: <a href="https://github.com/DirtBagXon/hypseus-singe"><strong>(Hypseus-singe)</strong></a></td>
+    <td>SA: <a href="https://github.com/DirtBagXon/hypseus-singe"><strong>(Hypseus-singe)</strong></a></td><td><a href="https://retrogamecorps.com/2021/01/20/guide-daphne-on-the-rg351p-and-rg350-devices/">RGC guide</a></td>
   </tr>
   <tr>
     <td>Final Burn Neo</td><td>Arcade</td><td>RA: <a href="https://docs.libretro.com/library/fbneo"><strong>(fbneo)</strong></a>, <a href="https://docs.libretro.com/library/mame2003_plus">mame2003_plus</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a>, <a href="https://github.com/libretro/fbalpha">fbalpha2019</a></td><td>

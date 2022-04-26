@@ -37,7 +37,7 @@ BUTTON 3      x
 MOVEMENT      d-pad or left-analog
 QUIT          select+start
 ```
-to add functions, edit /storage/.config/game/configs/hypseus/hypinput.ini under `[KEYBOARD]` section by changing third number for a function from `0` (disabled) to the joystick button number
+to add functions, edit `/storage/.config/game/configs/hypseus/hypinput.ini` under `[KEYBOARD]` section by changing third number for a function from `0` (disabled) to the joystick button number
 
 retrieve joystick button numbers with
 

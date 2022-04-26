@@ -34,7 +34,7 @@ START         start
 BUTTON 1      a
 BUTTON 2      b
 BUTTON 3      x
-MOVEMENT      d-pad
+MOVEMENT      d-pad or left-analog
 QUIT          select+start
 ```
 </td>

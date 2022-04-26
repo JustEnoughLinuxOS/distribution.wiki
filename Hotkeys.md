@@ -43,10 +43,12 @@ retrieve joystick button numbers with
 
 ```jstest /dev/input/js0```
 
-the following assigns quit to L1 and pause to R1
+the following assigns quit to ```L1``` and pause to ```R1```
 
 ```[KEYBOARD]```
+
 ```KEY_QUIT = SDLK_ESCAPE 0 5```
+
 ```KEY_PAUSE = SDLK_p 0 6```
 </td>
   </tr>

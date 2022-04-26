@@ -45,11 +45,12 @@ retrieve joystick button numbers with
 
 the following assigns quit to ```L1``` and pause to ```R1```
 
-```[KEYBOARD]```
+```
+[KEYBOARD]
+KEY_QUIT = SDLK_ESCAPE 0 5
+KEY_PAUSE = SDLK_p 0 6
 
-```KEY_QUIT = SDLK_ESCAPE 0 5```
-
-```KEY_PAUSE = SDLK_p 0 6```
+```
 </td>
   </tr>
   <tr>

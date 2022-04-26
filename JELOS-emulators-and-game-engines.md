@@ -20,7 +20,7 @@
 ```daphne```</td><td rowspan=2 valign="top">.daphne .DAPHNE</td><td rowspan="2"><a href="https://github.com/libretro/daphne#game-compatibility-at-initial-commit">daphne</a></td>
   </tr>
   <tr>
-    <td>SA: <a href="https://github.com/DirtBagXon/hypseus-singe"><strong>(HYPSEUS)</strong></a></td>
+    <td>SA: <a href="https://github.com/DirtBagXon/hypseus-singe"><strong>(Hypseus-singe)</strong></a></td>
   </tr>
   <tr>
     <td>Final Burn Neo</td><td>Arcade</td><td>RA: <a href="https://docs.libretro.com/library/fbneo"><strong>(fbneo)</strong></a>, <a href="https://docs.libretro.com/library/mame2003_plus">mame2003_plus</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a>, <a href="https://github.com/libretro/fbalpha">fbalpha2019</a></td><td>

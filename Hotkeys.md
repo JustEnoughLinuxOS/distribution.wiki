@@ -37,7 +37,21 @@ BUTTON 3      x
 MOVEMENT      d-pad or left-analog
 QUIT          select+start
 ```
-saved in /storage/.config/game/configs/hypseus/hypinput.ini
+to add functions, edit /storage/.config/game/configs/hypseus/hypinput.ini under `[KEYBOARD]` section by changing third number for a function from `0` (disabled) to the joystick button number
+
+retrieve joystick button numbers with
+
+```
+jstest /dev/input/js0
+```
+
+the following assigns quit to L1 and pause to R1
+
+```
+[KEYBOARD]
+KEY_QUIT = SDLK_ESCAPE 0 5
+KEY_PAUSE = SDLK_p 0 6
+```
 </td>
   </tr>
   <tr>

@@ -17,7 +17,7 @@
   <tr>
     <td rowspan=2 valign="top">Daphne</td><td rowspan=2 valign="top">Various</td><td>RA: <a href="https://github.com/libretro/daphne">daphne</a></td><td rowspan=2>
 
-```daphne```</td><td rowspan="2" valign="top">.daphne .DAPHNE <a href="https://retrogamecorps.com/2021/01/20/guide-daphne-on-the-rg351p-and-rg350-devices/">RGC guide</a></td><td rowspan="2"><a href="https://github.com/libretro/daphne#game-compatibility-at-initial-commit">daphne</a></td>
+```daphne```</td><td rowspan="2" valign="top">.daphne .DAPHNE\ <a href="https://retrogamecorps.com/2021/01/20/guide-daphne-on-the-rg351p-and-rg350-devices/">RGC guide</a></td><td rowspan="2"><a href="https://github.com/libretro/daphne#game-compatibility-at-initial-commit">daphne</a></td>
   </tr>
   <tr>
     <td>SA: <a href="https://github.com/DirtBagXon/hypseus-singe"><strong>(Hypseus-singe)</strong></a></td>

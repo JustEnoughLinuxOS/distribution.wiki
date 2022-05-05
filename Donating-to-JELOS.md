@@ -17,14 +17,12 @@ At JELOS we have been able to keep our expenses low by repurposing hardware and 
 | Total Spend | | | $23 | Annual |
 				
 ## Build Infrastructure
-The JELOS build infrastructure is comprised of two nodes.  Marvin operates as the primary build node for GitHub actions. This is the node we use to build and push development and stable releases to GitHub.  Trillian is the primary development host, and it also serves as a backup for Marvin.  Build node specs can be found in the table below:
+The JELOS build infrastructure consists of two virtual machines running within a Proxmox cluster.  Marvin operates as the primary build node for self-hosted GitHub actions. This is the node we use to build and push development and stable releases to GitHub.  Trillian is the primary development host.  Build node specs can be found in the table below:
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|
-|Marvin | i7-6700HQ | 4c/8t | 16GB DDR4 | 256GB + 512GB SSD | GitHub Runner |
-|Trillian | i5-8250U | 4c/8t | 16GB DDR4 | 512GB SSD | Local development |
-
-Build nodes are self-hosted, and active 24/7 or on demand.
+|marvin | kvm64 | 4c/4t | 12GB DDR4 | 1TB (NAS) | GitHub Runner |
+|trillian | kvm64 | 4c/4t | 12GB DDR4 | 1TB (NAS) | Local development |
 
 ## Project and Web Hosting
 GitHub serves our release packages, as well as our WIKI.  Our domain, https://www.jelos.org is hosted with GitHub pages and is a simple WIKI redirect.  Currently, JELOS does not take advantage of functionality that requires a paid GitHub plan.

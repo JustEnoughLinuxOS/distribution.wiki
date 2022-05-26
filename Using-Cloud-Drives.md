@@ -78,7 +78,7 @@ and press `enter`
 
 Note the version number, which is required for a later step
 
-![Rclone version installed in JELOS](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/ssh%20rclone%20version.png "Check version of rclone")
+![Rclone version installed in JELOS](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20version.png "Check version of rclone")
 
 Now type
 ```
@@ -93,11 +93,11 @@ type in a name for the site, then press `enter`
 
 rclone suggest using `remote` and in this example the remote site is called `rg503`
 
-![Type: rclone config](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/ssh%20rclone%20config.png "rclone config")
+![Type: rclone config](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20config.png "rclone config")
 
 Choose from the list of cloud providers that is displayed. For Dropbox, type `12` and `enter` in this example
 
-![Select cloud provider](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/ssh%20rclone%20config%20select%20dropbox.png "type 12 for Dropbox")
+![Select cloud provider](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20config%20select%20dropbox.png "type 12 for Dropbox")
 
 *The next options displayed are slightly different from the Dropbox example on rclone website*
 
@@ -105,15 +105,15 @@ For client_id and client_secret press `enter` and `enter` to skip, or read [Rclo
 
 Type `n` to skip editing the advanced config
 
-![Skip Client ID, secret and advanced config](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/ssh%20rclone%20config%20client%20id.png "type enter to skip, then n for no")
+![Skip Client ID, secret and advanced config](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20config%20client%20id.png "type enter to skip, then n for no")
 
 For auto config, select `n` for remote or headless machine (i.e. JELOS device that doesn't have a web browser)
 
-![No auto-config for remote or headless machine](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/ssh%20rclone%20config%20remote%20machine.png "type n for no")
+![No auto-config for remote or headless machine](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20config%20remote%20machine.png "type n for no")
 
 Instructions are provided explaining how to authorize the connection from the remote device to the cloud service
 
-![Device with web-browser is required for authorization](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/ssh%20rclone%20config%20authorize%20and%20paste%20token.png "Use pc to authorize connection")
+![Device with web-browser is required for authorization](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20config%20authorize%20and%20paste%20token.png "Use pc to authorize connection")
 
 ### Install and run rclone on machine with a web-browser to authorize connection to cloud service
 
@@ -129,15 +129,15 @@ rclone authorize dropbox
 
 and press `enter`
 
-![Authorize dropbox for rclone](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/rclone%20authorise%20dropbox.png "Authorize rclone from terminal command prompt")
+![Authorize dropbox for rclone](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/rclone%20authorise%20dropbox.png "Authorize rclone from terminal command prompt")
 
 Rclone will launch a web page to enable login to the cloud service and authorization of the connection
 
-![Authorize dropbox for rclone](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/rclone%20authorise%20from%20pc.png "Confirm authorization of rclone connection")
+![Authorize dropbox for rclone](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/rclone%20authorise%20from%20pc.png "Confirm authorization of rclone connection")
 
 After successful authorization, the terminal window will display the authorization token that needs to be pasted into JELOS ssh
 
-![Copy authorization token](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/rclone%20authorise%20login%20then%20paste%20into%20remote%20ssh.png "Copy token to paste into JELOS ssh")
+![Copy authorization token](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/rclone%20authorise%20login%20then%20paste%20into%20remote%20ssh.png "Copy token to paste into JELOS ssh")
 
 Copy the entire token
 
@@ -145,7 +145,7 @@ Copy the entire token
 
 Paste authorization token into JELOS command prompt, then type `y` to confirm that the remote connection is correct
 
-![Paste authorization token into ssh](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/ssh%20rclone%20config%20authorize%20and%20paste%20token.png "Paste token at config_token prompt")
+![Paste authorization token into ssh](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20config%20authorize%20and%20paste%20token.png "Paste token at config_token prompt")
 
 The connection is now configured and can be tested
 
@@ -160,6 +160,6 @@ where `rg503` is the name of the remote connection (rclone example names the rem
 
 The names of the top-level folders within Dropbox cloud service will be displayed
 
-![Dropbox folder names are displayed](https://github.com/JustEnoughLinuxOS/distribution/tree/gh-pages/images/ssh%20rclone%20list%20top-level%20directories%20on%20dropbox.png "Top-level folder names in Dropbox cloud service")
+![Dropbox folder names are displayed](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20list%20top-level%20directories%20on%20dropbox.png "Top-level folder names in Dropbox cloud service")
 
 Now that the connection is set up and authorized [Using Rclone](https://github.com/JustEnoughLinuxOS/distribution/wiki/Using-Cloud-Drives#using-rclone) and [Using Cloud Backup and Restore](https://github.com/JustEnoughLinuxOS/distribution/wiki/Using-Cloud-Drives#using-cloud-backup-and-restore) explain how to configure and use the connection for backup

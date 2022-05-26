@@ -117,7 +117,7 @@ Instructions are provided explaining how to authorize the connection from the re
 
 ### Install and run rclone on machine with a web-browser to authorize connection to cloud service
 
-Download rclone for the device with web-browser that will be used to authorize the connection
+Download rclone on a device with a web-browser so rclone can use a web-page to authorize the connection by allowing you to login with your authorization credentials for the cloud service
 
 [Rclone download server](https://downloads.rclone.org/ "Download same version of rclone for authorisation")
 

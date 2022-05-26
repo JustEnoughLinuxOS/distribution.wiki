@@ -119,7 +119,7 @@ Instructions are provided explaining how to authorize the connection from the re
 
 Download rclone for the device with web-browser that will be used to authorize the connection
 
-![Rclone download server](https://downloads.rclone.org/ "Download same version of rclone for authorisation")
+[Rclone download server](https://downloads.rclone.org/ "Download same version of rclone for authorisation")
 
 Use terminal window (e.g. `CMD` on Windows) to browse to rclone executable and run 
 

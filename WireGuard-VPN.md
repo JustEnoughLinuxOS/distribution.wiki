@@ -66,4 +66,5 @@ wg-quick down /storage/.config/wireguard/wg0.conf
 ```
 ### Links
 WireGuard homepage [link](https://www.wireguard.com/)
+
 WireGuard is also supported in ConnMan VPN plugin using ssh command line [link](https://wiki.libreelec.tv/configuration/wireguard)

@@ -35,6 +35,7 @@ Connect to configured VPN server
 * Select "Wireguard VPN" and turn it on
 * Select "Back" button to exit setting dialog
 * WireGuard VPN should be connected
+
 Disconnect from configured VPN server
 * Press "start" button to go into Emulation Station Main Menu
 * Select Network Settings submenu

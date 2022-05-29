@@ -1,15 +1,15 @@
 # Using WireGuard VPN
-JELOS now supports WireGuard VPN, which allows to connect securely to your local network securely from any place in the word. Since game streaming becomes more popular, it allows playing AAA games streamed over the internet from your home computer on your console while traveling.
+JELOS now supports WireGuard VPN, which connects securely to your local network from any place in the world. As game streaming becomes more popular, it enables AAA games, streamed over the internet from your home computer, to be played on your console while traveling.
 
 ## Configuring WireGuard VPN in JELOS
-Typically the configuration includes copying your config file into the device and then enabling WireGuard VPN in Emulation Station Network Settings menu.
+Typically the configuration involves copying your WireGuard VPN config file over to your JELOS device and then enabling WireGuard VPN in Emulation Station Network Settings menu.
 
 ### WireGuard Config
 JELOS uses standard WireGuard config file format. The file is typically provided by your VPN provider. If you want to host your own VPN Server on your local network, there are plenty of tutorials available online.
 
-Currently only the single connection is supported. The WireGuard config file must be placed in the known location - `/storage/.config/wireguard/wg0.conf`. Please use SSH or Samba to create the file there.
+Currently only the single connection is supported. The WireGuard config file must be placed in the following location - `/storage/.config/wireguard/wg0.conf`. Please use SSH or Samba to create the file there.
 
-Don't forget to restart emulation station to pick up the changes.
+Don't forget to restart Emulation Station to pick up the changes.
 
 Sample `wg0.conf` file
 ```
@@ -25,9 +25,9 @@ Endpoint = <server>:<port>
 > Note: "DNS" option is not yet supported in the config. Please remove line starting with "DNS" from your config file.
 
 ### Enabling WireGuard connection
-Emulation Station now has new menu item toggle to enable or disable WireGuard VPN connection. Use it turn connection on or off.
+Emulation Station now has a new menu item toggle to enable or disable WireGuard VPN connection. Use it turn the connection on or off.
 
-> Note: make sure that wireguard config file is present on the device, see the section above. The menu option is only available when config file is present.
+> Note: make sure that WireGuard config file is present on the device, see the [Configuring WireGuard VPN in JELOS](https://github.com/JustEnoughLinuxOS/distribution/wiki/WireGuard-VPN#Configuring-WireGuard-VPN-in-JELOS) section above. The menu option is only available when the config file is present.
 
 Connect to configured VPN server
 * Press "start" button to go into Emulation Station Main Menu

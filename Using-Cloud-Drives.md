@@ -89,9 +89,11 @@ and press `enter`
 
 type `n` to create a new remote site
 
-type in a name for the site, then press `enter`
+type in a name for the site (use a name without spaces), then press `enter`
 
-rclone suggest using `remote` and in this example the remote site is called `rg503`
+> rclone suggest using `remote`, but in this example the remote site is called `rg503`
+
+> don’t include spaces in the site’s name. Rclone does allow names that include spaces, but rsync will fail if a site name with spaces is used in the cloud backup script.
 
 ![Type: rclone config](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20config.png "rclone config")
 
@@ -120,6 +122,8 @@ Instructions are provided explaining how to authorize the connection from the re
 Download rclone on a device with a web-browser so rclone can use a web-page to authorize the connection by allowing you to login with your authorization credentials for the cloud service
 
 [Rclone download server](https://downloads.rclone.org/ "Download same version of rclone for authorisation")
+
+> Download the same version of rclone as is installed on JELOS device, as noted above.
 
 Use terminal window (e.g. `CMD` on Windows) to browse to rclone executable and run 
 

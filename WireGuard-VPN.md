@@ -65,6 +65,54 @@ wg-quick up /storage/.config/wireguard/wg0.conf
 # Bring tunnel down
 wg-quick down /storage/.config/wireguard/wg0.conf
 ```
+### Server Configuration (for advanced users)
+The local PC can be setup to be a WireGuard server. This allows accessing that PC (and a local network if SNAT is enabled) from the remote location using the device.
+
+The configuration is the following:
+* Generate pair of configuration files
+* Install WireGuard on your local PC and import server config
+* Setup Port Forwarding for WireGuard port from your local router to your local PC
+* Enable WireGuard on your device 
+
+#### Config Pair generation
+The device have a helper script which can generate a pair of configuration files for the device and for the local PC with WireGuard server.
+
+The script should be executed from SSH terminal.
+```
+# Generate config file
+wg-genconfig
+```
+The script will generate `wg0.conf` and `wg0.conf.server` files.
+
+##### `wg0.conf.server` server config
+```
+[Interface]
+PrivateKey = <server private key>
+# PublicKey = <server public key>
+Address = 10.111.10.1/24
+ListenPort = 51820
+
+# If you want to access other devices on the same network,
+# you need to enable SNAT, the lines below.
+# Make sure that eth0 matches your main network interface.
+#PostUp = echo 1 > /proc/sys/net/ipv4/ip_forward
+#PostUp = iptables -A FORWARD -i %i -j ACCEPT
+#PostUp = iptables -A FORWARD -o %i -j ACCEPT
+#PostUp = iptables -t nat -A POSTROUTING -s 10.111.10.0/24 -o eth0 -j MASQUERADE
+#PostDown = iptables -D FORWARD -i %i -j ACCEPT
+#PostDown = iptables -D FORWARD -o %i -j ACCEPT
+#PostDown = iptables -t nat -D POSTROUTING -s 10.111.10.0/24 -o eth0 -j MASQUERADE
+
+[Peer]
+PublicKey = <device public key>
+AllowedIPs = 10.111.10.2/32
+```
+If you want you device to access your local network, you need to enable SNAT, allow your local PC forward network packets to other devices on your local network. That is done by uncommenting PostUp/PostDown commands in the config. 
+
+#### Install WireGuard on your local PC
+* Download the client for your OS from [here](https://www.wireguard.com/install/).
+* Import  wg0.conf.server and enable the tunnel.
+
 ### Links
 * WireGuard homepage [link](https://www.wireguard.com/)
 * WireGuard is also supported in ConnMan VPN plugin using ssh command line [link](https://wiki.libreelec.tv/configuration/wireguard)

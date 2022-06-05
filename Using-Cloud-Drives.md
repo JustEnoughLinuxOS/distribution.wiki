@@ -151,7 +151,7 @@ Paste authorization token into JELOS command prompt, then type `y` to confirm th
 
 ![Paste authorization token into ssh](https://github.com/JustEnoughLinuxOS/distribution/blob/gh-pages/images/ssh%20rclone%20config%20authorize%20and%20paste%20token.png "Paste token at config_token prompt")
 
-The connection is now configured and can be tested
+The connection is now configured and can be tested (`q` to quit rclone config)
 
 Type 
 ```
@@ -160,7 +160,7 @@ rclone lsd rg503:
 
 where `rg503` is the name of the remote connection (rclone example names the remote connection as `remote`)
 
-**don't forget to add `:` to the name of remote connection**
+> **don't forget to add `:` to the name of remote connection**
 
 The names of the top-level folders within Dropbox cloud service will be displayed
 

@@ -42,29 +42,7 @@ Disconnect from configured VPN server
 * Select "Wireguard VPN" and turn it off
 * Select "Back" button to exit setting dialog
 * WireGuard VPN should be disconnected
-## Troubleshooting
-### Diagnostics
-Sometimes the tunnel doesn't establish successfully. The following commands can useful to diagnose issues.
 
-The commands below should be executed on the device using SSH shell access.
-
-```
-# Check the status of active tunnels.
-# You should see the connection statistics.
-wg show
-```
-```
-# Check my public ip address
-curl ifconfig.co -4
-```
-```
-# Bring tunnel up
-wg-quick up /storage/.config/wireguard/wg0.conf
-```
-```
-# Bring tunnel down
-wg-quick down /storage/.config/wireguard/wg0.conf
-```
 ### Server Configuration (for advanced users)
 The local PC can be setup to be a WireGuard server. This allows accessing that PC (and a local network if SNAT is enabled) from the remote location using the device.
 
@@ -112,6 +90,30 @@ If you want you device to access your local network, you need to enable SNAT, al
 #### Install WireGuard on your local PC
 * Download the client for your OS from [here](https://www.wireguard.com/install/).
 * Import  wg0.conf.server and enable the tunnel.
+
+## Troubleshooting
+### Diagnostics
+Sometimes the tunnel doesn't establish successfully. The following commands can useful to diagnose issues.
+
+The commands below should be executed on the device using SSH shell access.
+
+```
+# Check the status of active tunnels.
+# You should see the connection statistics.
+wg show
+```
+```
+# Check my public ip address
+curl ifconfig.co -4
+```
+```
+# Bring tunnel up
+wg-quick up /storage/.config/wireguard/wg0.conf
+```
+```
+# Bring tunnel down
+wg-quick down /storage/.config/wireguard/wg0.conf
+```
 
 ### Links
 * WireGuard homepage [link](https://www.wireguard.com/)

@@ -2,8 +2,6 @@
   * No. JELOS is something that we develop for fun, it is provided as-is.  There are a variety of avenues to seek community help, but this is a tinkerer's distribution so you may need to get your hands dirty to solve your problems.
 ## Do you plan to add additional ports, software, or emulators?
   * I add things to JELOS as I have an itch to scratch, as does the community of contributors.  If you would like to add something to JELOS, pull requests are welcomed.
-## What about N64, Dreamcast, Saturn, Jaguar, PSP, etc on the 552?
-  * Those platforms perform best in Android on the 552, and I have no interest in them.  I recommend that you use Android instead for those.
 ## Which emulators and game engines are supported by JELOS?
   * [See JELOS emulators and game engines](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines)
 ## Will you support my device?

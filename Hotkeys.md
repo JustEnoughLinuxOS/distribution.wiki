@@ -124,7 +124,7 @@ R1            R
 ANALOG LEFT   analog
 ANALOG RIGHT  cross(down) circle(right) triangle(up) square(left)
 D-PAD         up/down/left/right
-R3            PPSSPPSDL menu
+L3            PPSSPPSDL menu
 ```
 </td>
   </tr>

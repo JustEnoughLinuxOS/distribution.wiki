@@ -34,3 +34,6 @@ The initial connection to Tailscale will require authentication.
 The magic of Tailscale happens when it’s installed on multiple devices. Add more of your devices and share Tailscale with your peers to grow your private network.
 
 Add more machines to your network by repeating step 2, or 3, or by  [inviting others to join your network](https://tailscale.com/kb/1064/invite-team-members).
+
+## Links
+* Tailscale homepage [link](https://tailscale.com/)

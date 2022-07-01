@@ -15,8 +15,8 @@
     * ```ssh-copy-id root@jelos```
 ## I have an RG351P and I can't see the games partition in Windows or macOS.
   * JELOS does not create an ExFAT partition on SD1, and expands the full card using ext4.  The best way to copy files back and forth to this device is to enable SAMBA, and connect to the device over a network.
-    * Windows Users can connect by entering ```\\RG351P``` or ```\\The device IP address``` into the address bar in Windows Explorer.
-    * Mac users can connect by selecting "Go" from the Finder menu, followed by "Connect to Server", then enter "smb://RG351P".
+    * Windows Users can connect by entering ```\\RG351P``` or ```\\device IP address``` into the address bar in Windows Explorer.
+    * Mac users can connect by selecting "Go" from the Finder menu, followed by "Connect to Server", then enter ```smb://RG351P``` or ```smb://device IP address```.
   * Log in as root.  The root password is required for access which can be found in the system menu.
 ## I want to add games to SD Card 1 and see them in my EmulationStation games list.
   * A custom facility has been added to JELOS to enable things such as this, to use it add a script to /storage/.config/autostart to create a bind mount and add your games to the directory on your primary SD card.  They will appear in ES after a restart of the ES service or a reboot.  To create a bind mount, use the example below, changing as necessary.

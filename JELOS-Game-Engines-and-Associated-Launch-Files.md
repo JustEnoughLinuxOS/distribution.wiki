@@ -10,7 +10,7 @@ PATH=sw
 GRP=SW.GRP
 ```
 where the Shadow Warrior games files are stored in subfolder `sw`, i.e. `/storage/roms/build/sw/`
-:Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
+> Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
  
 ## .Doom files
 These files must be created for each **WAD** that you want to load with gzdoom or lzdoom. The file contains `IWAD` variables and optional `MOD` variables. Multiple `IWAD` and `MOD` variables can be used in the same file to load multiple wads, mods and packages. Therefore, multiple **.doom** files can be created for the same **WAD** for each configuration of the game. It is recommended to store **WAD** files in a **iwads** subfolder and `MODs` in a **mods** subfolder and include the full path to each file in the **.doom** file.
@@ -20,6 +20,7 @@ Example: `/storage/roms/doom/doom.doom` contains
 IWAD=/storage/roms/doom/iwads/doom.wad
 ```
 to load vanilla doom
+> Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
 
 Example: `/storage/roms/doom/heretic-mod.doom` contains
 ```
@@ -37,6 +38,7 @@ Example: `/storage/roms/scummvm/Beneath a Steel Sky (CD VGA)/Beneath a Steel Sky
 ```
 sky
 ```
+> Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
 
 ## .Ecwolf files
 These files must be created for each Wolfenstein 3D compatible game. The file contains `DATA` variable with the extension of the game files and `PK3` variables for each separate package file to load. `PK3` variables must be sequentially numbered with **_1**, **_2** etc.
@@ -47,6 +49,7 @@ DATA=WL6
 PK3_1=/storage/roms/ecwolf/ecwolf.pk3
 ```
 where the Wolfenstein 3D game files have extension **.WL6**
+> Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
 
 Example: `/storage/roms/ecwolf/spear of destiny.ecwolf contains
 ```

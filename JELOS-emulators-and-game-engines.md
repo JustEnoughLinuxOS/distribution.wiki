@@ -498,12 +498,12 @@
   <tr>
     <td>Build Engine</td><td>3D Realms</td><td>SA: <a href="https://raze.zdoom.org/about"><strong>(raze)</strong></a></td><td>
 
-```build```</td><td><a href="https://amberelec.org/System-Build-Engine#how-to-create-a-build-file">.build</a></td><td><a href="https://zdoom.org/wiki/Raze#Supported_games">Supported games</a></td>
+```build```</td><td>[.build](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-Game-Engines-and-Associated-Launch-Files#build-files)</td><td><a href="https://zdoom.org/wiki/Raze#Supported_games">Supported games</a></td>
   </tr>
   <tr>
     <td rowspan=3>Doom</td><td rowspan=3>id Software</td><td>SA: <a href="https://github.com/coelckers/gzdoom"><strong>(gzdoom)</strong></a></td><td rowspan=3>
 
-```doom```</td><td rowspan=3><a href="https://amberelec.org/System-Doom#how-to-create-a-doom-file">.doom</a></td><td rowspan=2><a href="https://zdoom.org/wiki/IWAD">IWAD</a></td>
+```doom```</td><td rowspan=3>[.doom](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-Game-Engines-and-Associated-Launch-Files#doom-files)</td><td rowspan=2><a href="https://zdoom.org/wiki/IWAD">IWAD</a></td>
   </tr>
   <tr>
     <td>SA: <a href="https://github.com/drfrag666/gzdoom">lzdoom</a></td>
@@ -539,7 +539,7 @@
   <tr>
     <td rowspan=2>ScummVM</td><td rowspan=2>Various</td><td>RA: <a href="https://docs.libretro.com/library/scummvm/">scummvm</a></td><td rowspan=2>
 
-```scummvm```</td><td rowspan=2>.sh .SH .svm .SVM .scummvm</td><td rowspan=2><a href="https://www.scummvm.org/compatibility/">Compatibility</a></td>
+```scummvm```</td><td rowspan=2>.sh .SH .svm .SVM [.scummvm](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-Game-Engines-and-Associated-Launch-Files#scummvm-files)</td><td rowspan=2><a href="https://www.scummvm.org/compatibility/">Compatibility</a></td>
   </tr>
   <tr>
     <td>SA: <a href="https://www.scummvm.org/"><strong>(SCUMMVMSA)</strong></a></td>
@@ -557,7 +557,7 @@
   <tr>
     <td>Wolfenstein 3D</td><td>id Software</td><td>SA: <a href="http://maniacsvault.net/ecwolf/wiki/Main_Page"><strong>(ecwolf)</strong></a></td><td>
 
-```ecwolf```</td><td><a href="https://351elec.de/System-Wolfenstein-3D#how-to-create-a-ecwolf-file">.ecwolf</a></td><td><a href="http://maniacsvault.net/ecwolf/wiki/Game_data">Game data</a></td>
+```ecwolf```</td><td>[.ecwolf](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-Game-Engines-and-Associated-Launch-Files#ecwolf-files)</td><td><a href="http://maniacsvault.net/ecwolf/wiki/Game_data">Game data</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/christianhaitian/PortMaster/blob/main/README.md">Port Master</a></td><td>Ports</td><td><a href="https://github.com/christianhaitian/PortMaster/wiki">various</a></td><td>

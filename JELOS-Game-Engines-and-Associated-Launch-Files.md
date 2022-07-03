@@ -10,6 +10,7 @@ PATH=sw
 GRP=SW.GRP
 ```
 where the Shadow Warrior games files are stored in subfolder `sw`, i.e. `/storage/roms/build/sw/`
+:Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
  
 ## .Doom files
 These files must be created for each **WAD** that you want to load with gzdoom or lzdoom. The file contains `IWAD` variables and optional `MOD` variables. Multiple `IWAD` and `MOD` variables can be used in the same file to load multiple wads, mods and packages. Therefore, multiple **.doom** files can be created for the same **WAD** for each configuration of the game. It is recommended to store **WAD** files in a **iwads** subfolder and `MODs` in a **mods** subfolder and include the full path to each file in the **.doom** file.

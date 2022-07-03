@@ -8,9 +8,11 @@ Example: `/storage/roms/build/shadow warrior.build` contains
 ```
 PATH=sw
 GRP=SW.GRP
+-- end --
 ```
 where the Shadow Warrior games files are stored in subfolder `sw`, i.e. `/storage/roms/build/sw/`
 > Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
+> Note: add `-- end --` to the end of the file if it contains multiple lines
  
 ## .Doom files
 These files must be created for each **WAD** that you want to load with gzdoom or lzdoom. The file contains `IWAD` variables and optional `MOD` variables. Multiple `IWAD` and `MOD` variables can be used in the same file to load multiple wads, mods and packages. Therefore, multiple **.doom** files can be created for the same **WAD** for each configuration of the game. It is recommended to store **WAD** files in a **iwads** subfolder and `MODs` in a **mods** subfolder and include the full path to each file in the **.doom** file.
@@ -28,8 +30,10 @@ IWAD=/storage/roms/doom/iwads/heretic.wad
 IWAD=/storage/roms/doom/iwads/IWMPP_Heretic.wad
 MOD=/storage/roms/doom/mods/precise-crosshair-v1.4.1.pk3
 MOD=/storage/roms/doom/mods/target-spy-v2.0.1.pk3
+-- end --
 ```
 to load Heretic with additional patches and mods.
+> Note: add `-- end --` to the end of the file when it contains multiple lines
 
 ## .Scummvm or .svm files
 These files are created by a script in `scummvm` folder that will scan for game folders and generate the relevant files to launch those games. The files are stored within the game's subfolder and contain the <a href="https://www.scummvm.org/compatibility/"> <strong>Game Short Name</strong></a>. `.scummvm` and `.svm` files are identical and interchangeable.
@@ -47,13 +51,18 @@ Example: `/storage/roms/ecwolf/wolfenstein3d.ecwolf contains
 ```
 DATA=WL6
 PK3_1=/storage/roms/ecwolf/ecwolf.pk3
+-- end --
 ```
 where the Wolfenstein 3D game files have extension **.WL6**
 > Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
+> Note: add `-- end --' to the end of the file
 
 Example: `/storage/roms/ecwolf/spear of destiny.ecwolf contains
 ```
 DATA=SOD
 PK3_1=/storage/roms/ecwolf/ecwolf.pk3
+-- end --
 ```
 where the Spear of Destiny game files have extension **.SOD**
+> Note: add `-- end --' to the end of the file
+

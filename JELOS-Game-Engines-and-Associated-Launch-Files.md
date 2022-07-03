@@ -55,7 +55,7 @@ PK3_1=/storage/roms/ecwolf/ecwolf.pk3
 ```
 where the Wolfenstein 3D game files have extension **.WL6**
 > Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
-> Note: add `-- end --' to the end of the file
+> Note: add `-- end --` to the end of the file
 
 Example: `/storage/roms/ecwolf/spear of destiny.ecwolf contains
 ```
@@ -64,5 +64,5 @@ PK3_1=/storage/roms/ecwolf/ecwolf.pk3
 -- end --
 ```
 where the Spear of Destiny game files have extension **.SOD**
-> Note: add `-- end --' to the end of the file
+> Note: add `-- end --` to the end of the file
 

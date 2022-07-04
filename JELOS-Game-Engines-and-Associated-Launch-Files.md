@@ -1,7 +1,8 @@
 # Game Engine Launch Files
 Game engines such as Build Engine, GZDoom, LZDoom, ScummVM and ECWolf use launch files for launching the game with the specified files and mods. Most are configurable to enable different configurations of game files and mods per game.
+> Note: the extensions for game engine launch files are case-sensitive, so make sure these extensions are lower case, and make sure any references to game files match the case of the game files exactly (e.g. if the game file is `DOOM.WAD` then trying to launch it as `doom.wad` won't work).
 
-## .Build files
+## .build files
 These files must be created for each build engine game that will be launched with raze. The file contains a `PATH` variable and an optional `GRP` variable. The `PATH` variable points to the subfolder containing the game's **GRP** file. The optional `GRP` variable is used to identify the specific **GRP** file to load for games with multiple **GRP** files.
 
 Example: `/storage/roms/build/shadow warrior.build` contains
@@ -15,7 +16,7 @@ where the Shadow Warrior games files are stored in subfolder `sw`, i.e. `/storag
 
 > Note: add `-- end --` to the end of the file if it contains multiple lines
  
-## .Doom files
+## .doom files
 These files must be created for each **WAD** that you want to load with gzdoom or lzdoom. The file contains `IWAD` variables and optional `MOD` variables. Multiple `IWAD` and `MOD` variables can be used in the same file to load multiple wads, mods and packages. Therefore, multiple **.doom** files can be created for the same **WAD** for each configuration of the game. It is recommended to store **WAD** files in a **iwads** subfolder and `MODs` in a **mods** subfolder and include the full path to each file in the **.doom** file.
 
 Example: `/storage/roms/doom/doom.doom` contains
@@ -36,7 +37,7 @@ MOD=/storage/roms/doom/mods/target-spy-v2.0.1.pk3
 to load Heretic with additional patches and mods.
 > Note: add `-- end --` to the end of the file when it contains multiple lines
 
-## .Scummvm or .svm files
+## .scummvm or .svm files
 These files are created by a script in `scummvm` folder that will scan for game folders and generate the relevant files to launch those games. The files are stored within the game's subfolder and contain the <a href="https://www.scummvm.org/compatibility/"> <strong>Game Short Name</strong></a>. `.scummvm` and `.svm` files are identical and interchangeable.
 
 Example: `/storage/roms/scummvm/Beneath a Steel Sky (CD VGA)/Beneath a Steel Sky (CD VGA).scummvm` contains
@@ -45,7 +46,7 @@ sky
 ```
 > Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
 
-## .Ecwolf files
+## .ecwolf files
 These files must be created for each Wolfenstein 3D compatible game. The file contains `DATA` variable with the extension of the game files and `PK3` variables for each separate package file to load. `PK3` variables must be sequentially numbered with **_1**, **_2** etc.
 
 Example: `/storage/roms/ecwolf/wolfenstein3d.ecwolf contains

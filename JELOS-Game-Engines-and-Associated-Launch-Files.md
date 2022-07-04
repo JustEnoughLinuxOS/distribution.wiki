@@ -12,6 +12,7 @@ GRP=SW.GRP
 ```
 where the Shadow Warrior games files are stored in subfolder `sw`, i.e. `/storage/roms/build/sw/`
 > Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
+
 > Note: add `-- end --` to the end of the file if it contains multiple lines
  
 ## .Doom files
@@ -55,6 +56,7 @@ PK3_1=/storage/roms/ecwolf/ecwolf.pk3
 ```
 where the Wolfenstein 3D game files have extension **.WL6**
 > Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
+
 > Note: add `-- end --` to the end of the file
 
 Example: `/storage/roms/ecwolf/spear of destiny.ecwolf contains

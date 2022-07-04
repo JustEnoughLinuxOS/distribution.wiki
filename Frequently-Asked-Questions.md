@@ -27,8 +27,8 @@
     * ```mount --bind /storage/roms/c64 /storage/c64```
     * Make it executable with chmod. ```chmod 0755 /storage/.config/autostart/001-bind```
 
-## What is the difference between the governor performance settings
+## What is the difference between the governor performance settings?
 [Interactive mode](https://patchwork.kernel.org/project/linux-pm/patch/1445967059-6897-1-git-send-email-czoborbalint@gmail.com/) ramps up faster than `ondemand`
 
-## Where are log files stored
+## Where are log files stored?
 `/var/log/`

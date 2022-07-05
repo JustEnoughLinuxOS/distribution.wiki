@@ -30,7 +30,7 @@ In the tools menu you will find two options, `Cloud Backup`, and `Cloud Restore`
 > Note: The cloud backup and restore tools are destructive, but they do not delete data by default.  Deletes are left to the user to manage.
 
 #### rsync.conf
-The rsync.conf configuration file contains parameters used by the cloud tools that provide the path for your cloud drive to be mounted, the path to sync the data from, and the destination for the sync.  The configuration is user editable, and the defaults are as follows:
+The rsync.conf configuration file contains parameters used by the cloud tools that provide the path for your cloud drive to be mounted, the path to sync the data from, the destination for the sync and rsync options for cloud backup and restore.  The configuration is user editable, and the defaults are as follows:
 ```
 ### This is the path where your cloud volume is mounted.
 MOUNTPATH="/storage/cloud"
@@ -40,6 +40,12 @@ SYNCPATH="GAMES"
 
 ### This is the path we are backup up from.
 BACKUPPATH="/storage/roms"
+
+### This allows changes to the rsync options for cloud_backup (pending stable release)
+RSYNCOPTSBACKUP="-raiv --prune-empty-dirs"
+
+### This allows changes to the rsync options for cloud_restore (pending stable release)
+RSYNCOPTSRESTORE="-raiv"
 ```
 
 #### rsync-rules.conf

@@ -67,7 +67,7 @@ limitations under the License.
   * Rewind: L2
   * Fast-Forward Toggle: R2
 
-## [Global Hotkeys](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/jelos/profile.d/98-jslisten)
+## Global [Hotkeys](https://github.com/JustEnoughLinuxOS/distribution/wiki/Hotkeys)
   * Pause: Start
   * Quit: Start+Select
   * Force-Close: L1+Start+Select
@@ -77,6 +77,8 @@ limitations under the License.
   * Back 60s: L2
   * Brightness Up: L1+DPad-Up
   * Brightness Down: L1+DPad-Down
+
+[Reference](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/jelos/profile.d/98-jslisten)
 
 ## Credits
 Like any Linux distribution, this project is not the work of one person. It is the work of many persons all over the world who have developed the open source bits without which this project could not exist. Special thanks to CoreELEC, LibreELEC, Anbernic, and to developers and contributors across the ARM handheld community.

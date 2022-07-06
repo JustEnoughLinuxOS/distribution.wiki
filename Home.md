@@ -78,7 +78,5 @@ limitations under the License.
   * Brightness Up: L1+DPad-Up
   * Brightness Down: L1+DPad-Down
 
-[Reference](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/jelos/profile.d/98-jslisten)
-
 ## Credits
 Like any Linux distribution, this project is not the work of one person. It is the work of many persons all over the world who have developed the open source bits without which this project could not exist. Special thanks to CoreELEC, LibreELEC, Anbernic, and to developers and contributors across the ARM handheld community.

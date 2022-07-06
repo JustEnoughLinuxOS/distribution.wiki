@@ -18,6 +18,7 @@
   * Back 60s: L2
   * Brightness Up: L1+DPad-Up
   * Brightness Down: L1+DPad-Down
+
 [Reference](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/jelos/profile.d/98-jslisten)
 
 # Emulator Hotkeys and Button Assignments

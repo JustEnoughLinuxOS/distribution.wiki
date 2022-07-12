@@ -27,6 +27,9 @@
     * ```mount --bind /storage/roms/c64 /storage/c64```
     * Make it executable with chmod. ```chmod 0755 /storage/.config/autostart/001-bind```
 
+## Where do I put music files to enable background music within emulationstation (while browsing my game library)?
+`/storage/roms/BGM`
+
 ## What is the difference between the governor performance settings?
 [Interactive mode](https://patchwork.kernel.org/project/linux-pm/patch/1445967059-6897-1-git-send-email-czoborbalint@gmail.com/) ramps up faster than `ondemand`
 

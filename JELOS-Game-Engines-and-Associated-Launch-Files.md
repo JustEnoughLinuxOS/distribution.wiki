@@ -56,6 +56,8 @@ PK3_1=/storage/roms/ecwolf/ecwolf.pk3
 -- end --
 ```
 where the Wolfenstein 3D game files have extension **.WL6**
+> Note: the data value must match the file extension of the game exactly and is case sensitive so `WL6` is not the same as `wl6`
+
 > Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
 
 > Note: add `-- end --` to the end of the file

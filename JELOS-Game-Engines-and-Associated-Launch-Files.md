@@ -49,7 +49,7 @@ sky
 ## .ecwolf files
 These files must be created for each Wolfenstein 3D compatible game. The file contains `DATA` variable with the extension of the game files and `PK3` variables for each separate package file to load. `PK3` variables must be sequentially numbered with **_1**, **_2** etc.
 
-Example: `/storage/roms/ecwolf/wolfenstein3d.ecwolf contains
+Example: `/storage/roms/ecwolf/wolfenstein3d.ecwolf` contains
 ```
 DATA=WL6
 PK3_1=/storage/roms/ecwolf/ecwolf.pk3
@@ -62,7 +62,7 @@ where the Wolfenstein 3D game files have extension **.WL6**
 
 > Note: add `-- end --` to the end of the file
 
-Example: `/storage/roms/ecwolf/spear of destiny.ecwolf contains
+Example: `/storage/roms/ecwolf/spear of destiny.ecwolf` contains
 ```
 DATA=SOD
 PK3_1=/storage/roms/ecwolf/ecwolf.pk3

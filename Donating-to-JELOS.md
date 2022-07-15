@@ -11,18 +11,18 @@ At JELOS we have been able to keep our expenses low by repurposing hardware and 
 |----|----|----|----|----|
 | Domain | jelos.org | 1| $12 | Annually |
 | Email | jelos.org | 1 | $11 | Annually |
-| Build Nodes | Trillian and Marvin| 2 | $0	| |
+| Build/Dev Nodes | Trillian and RandomDent| 2 | $0	| |
 | Project Hosting | GitHub | 1 | $0 | |
 | Target Devices | Manufacturer | N/A | N/A	| As Needed |
-| Total Spend | | | $23 | Annual |
+| Total Spend | | | $1249 + $23 Annually | |
 				
 ## Build Infrastructure
-The JELOS build infrastructure consists of two virtual machines running within a Proxmox cluster.  Marvin operates as the primary build node for self-hosted GitHub actions. This is the node we use to build and push development and stable releases to GitHub.  Trillian is the primary development host.  Build node specs can be found in the table below:
+RandomDent operates as the primary build node for self-hosted GitHub actions. This is the node we use to build and push development and stable releases to GitHub. Trillian is our primary development host.  Node specs can be found in the table below:
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|
-|marvin | kvm64 | 4c/4t | 12GB DDR4 | 1TB (NAS) | GitHub Runner |
-|trillian | kvm64 | 4c/4t | 12GB DDR4 | 1TB (NAS) | Local development |
+| randomdent | i7-7600HQ | 4c/8t | 16GB DDR4 | 500GB SSD + 1TB (NAS) | GitHub Runner |
+| trillian | i5-8250U | 4c/8t | 16GB DDR4 | 500GB SSD + 1TB (NAS) | Local Development |
 
 ## Project and Web Hosting
 GitHub serves our release packages, as well as our WIKI.  Our domain, https://www.jelos.org is hosted with GitHub pages and is a simple WIKI redirect.  Currently, JELOS does not take advantage of functionality that requires a paid GitHub plan.

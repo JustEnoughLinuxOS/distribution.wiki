@@ -27,6 +27,11 @@
     * ```mount --bind /storage/roms/c64 /storage/c64```
     * Make it executable with chmod. ```chmod 0755 /storage/.config/autostart/001-bind```
 
+## Where do I put bios files and files and Retroarch system files
+
+  * They go in ```roms/bios```
+  * System bios checker in ```game settings, missing bios``` identities missing files per emulator and indicates their required location
+
 ## Where do I put music files to enable background music within emulationstation (while browsing my game library)?
 `/storage/roms/BGM`
 

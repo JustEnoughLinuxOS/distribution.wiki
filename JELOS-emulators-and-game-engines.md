@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th align="left">System</th><th align="left">Manufacturer</th><th align="left">Emulator</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios</th>
+    <th align="left">System</th><th align="left">Manufacturer</th><th align="left">Emulator</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in ```roms/bios```; see also ```game settings, missing bios```</th>
   </tr>
   <tr>
     <td valign="top">Arcade</td><td valign="top">Various</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td>
@@ -48,7 +48,7 @@
 
 <table>
   <tr>
-    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios</th>
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in ```roms/bios```; see also ```game settings, missing bios``` </th>
   </tr>
   <tr>
     <td rowspan="4" valign="top">Atari</td><td>Atari 2600</td><td>RA: <a href="https://docs.libretro.com/library/stella/">stella</a>, <strong>(stella2014)</strong></td><td>
@@ -372,7 +372,7 @@
 
 <table>
   <tr>
-    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios</th>
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in ```roms/bios```; see also ```game settings, missing bios```</th>
   </tr>
   <tr>
     <td>Amstrad</td><td>Amstrad CPC</td><td>RA: <a href="https://docs.libretro.com/library/crocods"<strong>(crocods)</strong></a>, <a href="https://docs.libretro.com/library/caprice32">cap32</a></td><td>

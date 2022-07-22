@@ -52,7 +52,11 @@
 
 <table>
   <tr>
-    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in ```roms/bios```; see also ```game settings, missing bios``` </th>
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
+
+```roms/bios```; see also 
+
+```game settings, missing bios``` </th>
   </tr>
   <tr>
     <td rowspan="4" valign="top">Atari</td><td>Atari 2600</td><td>RA: <a href="https://docs.libretro.com/library/stella/">stella</a>, <strong>(stella2014)</strong></td><td>
@@ -258,7 +262,7 @@
 ```videopac```</td><td>.bin .BIN .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/o2em/#bios">o2em</a></td>
   </tr>
   <tr>
-    <td rowspan="13" valign="top">Sega</td><td>Dreamcast</td><td>RA: <a href="https://docs.libretro.com/library/flycast"><strong>(flycast)</strong></a></td><td>
+    <td rowspan="14" valign="top">Sega</td><td>Dreamcast</td><td>RA: <a href="https://docs.libretro.com/library/flycast"><strong>(flycast)</strong></a></td><td>
 
 ```dreamcast```</td><td>.cdi .CDI .gdi .GDI .chd .CHD .m3u .M3U</td><td><a href="https://docs.libretro.com/library/flycast/#bios">flycast</a></td>
   </tr>
@@ -376,7 +380,11 @@
 
 <table>
   <tr>
-    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in ```roms/bios```; see also ```game settings, missing bios```</th>
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
+
+```roms/bios```; see also 
+
+```game settings, missing bios```</th>
   </tr>
   <tr>
     <td>Amstrad</td><td>Amstrad CPC</td><td>RA: <a href="https://docs.libretro.com/library/crocods"<strong>(crocods)</strong></a>, <a href="https://docs.libretro.com/library/caprice32">cap32</a></td><td>

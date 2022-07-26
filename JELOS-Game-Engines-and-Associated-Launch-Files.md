@@ -48,7 +48,7 @@ These files are created by `_Scan ScummVM Games.sh` script in `/storage/.config/
 
 Example: `/storage/.config/scummvm/games/Beneath a Steel Sky (sky).scummvm` contains
 ```
---path="/roms/scummvm/Beneath a Steel Sky (CD VGA)" sky
+--path="/storage/roms/scummvm/Beneath a Steel Sky (CD VGA)" sky
 ```
 > Note: enclose filenames containing spaces with "quotes"
 

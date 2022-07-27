@@ -27,6 +27,16 @@
     * ```mount --bind /storage/roms/c64 /storage/c64```
     * Make it executable with chmod. ```chmod 0755 /storage/.config/autostart/001-bind```
 
+## How do I edit ```es_systems.cfg``` (for example, to modify the list of systems in EmuStation, add a custom core or script, or change the order that systems are displayed)?
+
+  * Copy the custom version of ```es_systems.cfg``` to ```~/.config/emulationstation```
+  * Stop emustation
+`systemctl stop emustation`
+  * Restart emustation to use the custom version
+`systemctl restart emustation`
+
+> Note: once it's edited any changes made by system updates will be ignored
+
 ## Where do I put bios files and files and Retroarch system files
 
   * They go in ```roms/bios```

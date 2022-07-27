@@ -31,8 +31,10 @@
 
   * Copy the custom version of ```es_systems.cfg``` to ```~/.config/emulationstation```
   * Stop emustation
+
 `systemctl stop emustation`
   * Restart emustation to use the custom version
+
 `systemctl restart emustation`
 
 > Note: once it's edited any changes made by system updates will be ignored

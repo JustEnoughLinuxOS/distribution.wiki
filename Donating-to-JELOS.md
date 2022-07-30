@@ -14,7 +14,7 @@ At JELOS we have been able to keep our expenses low by repurposing hardware and 
 | Build/Dev Nodes | Trillian and RandomDent| 2 | $0	| |
 | Project Hosting | GitHub | 1 | $0 | |
 | Target Devices | Manufacturer | N/A | N/A	| As Needed |
-| Total Spend | | | $1249 + $23 Annually | |
+| Total Spend | | | $23 Annually | |
 				
 ## Build Infrastructure
 RandomDent operates as the primary build node for self-hosted GitHub actions. This is the node we use to build and push development and stable releases to GitHub. Trillian is our primary development host.  Node specs can be found in the table below:

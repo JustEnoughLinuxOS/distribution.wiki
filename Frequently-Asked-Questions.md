@@ -18,6 +18,22 @@
     * Windows Users can connect to their device by unc path using the device name such as ```\\RG351P``` or by IP ```\\device IP address``` into the address bar in Windows Explorer.
     * Mac users can connect by selecting "Go" from the Finder menu, followed by "Connect to Server", then enter ```smb://RG351P``` or ```smb://device IP address```.
   * Log in as root.  The root password is required for access which can be found in the system menu.
+## How do I do a manual update without connecting to a network?
+Manually updating is simple, and only requires a USB drive and another device with a network connection.  Follow the process below to complete an on-device offline update.
+```
+1. Format a USB stick with ExFAT, FAT32, or ExFAT.
+2. Copy the JELOS update package (.tar) to the USB stick.
+3. Insert the USB stick into your device.
+4. Open 351Files from the tools menu.
+5. Browse to /var/media/{YourUsbStick}.
+6. Highlight the update package, press Y then select Copy.
+7. Browse to /storage/roms/update.
+8. Press Y then select Paste.
+9. When complete press Y and select Quit.
+10. Shut down the device using the start menu.
+11. Remove the USB stick.
+12. Power on the device.
+```
 ## I want to add games to SD Card 1 and see them in my EmulationStation games list.
   * A custom facility has been added to JELOS to enable things such as this, to use it add a script to /storage/.config/autostart to create a bind mount and add your games to the directory on your primary SD card.  They will appear in ES after a restart of the ES service or a reboot.  To create a bind mount, use the example below, changing as necessary.
     * This example uses file name 001-bind.

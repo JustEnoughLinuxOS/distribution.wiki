@@ -13,9 +13,9 @@
   * To set the root password over ssh and keep it in sync with EmulationStation, use ```setrootpass mynewpassword```.
   * Alternatively, copy your ssh key with ssh-copy-id, and leave rotation enabled.
     * ```ssh-copy-id root@jelos```
-## I have an RG351P and I can't see the games partition in Windows or macOS.
+## I have an RG351P or I'm using a single microsd and I can't see the games partition in Windows or macOS.
   * JELOS does not create an ExFAT partition on SD1, and expands the full card using ext4.  You can copy files back and forth to this device using SAMBA over a network, or by loading your files onto a EXT4, ExFAT, or FAT32 formatted usb stick and copy them with 351FILES or over ssh.
-    * Windows Users can connect by entering ```\\RG351P``` or ```\\device IP address``` into the address bar in Windows Explorer.
+    * Windows Users can connect to their device by unc path using the device name such as ```\\RG351P``` or by IP ```\\device IP address``` into the address bar in Windows Explorer.
     * Mac users can connect by selecting "Go" from the Finder menu, followed by "Connect to Server", then enter ```smb://RG351P``` or ```smb://device IP address```.
   * Log in as root.  The root password is required for access which can be found in the system menu.
 ## I want to add games to SD Card 1 and see them in my EmulationStation games list.

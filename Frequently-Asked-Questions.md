@@ -19,10 +19,10 @@
     * Mac users can connect by selecting "Go" from the Finder menu, followed by "Connect to Server", then enter ```smb://RG351P``` or ```smb://device IP address```.
   * Log in as root.  The root password is required for access which can be found in the system menu.
 ## How do I do a manual update without connecting to a network?
-Manually updating is simple, and only requires a USB drive and another device with a network connection.  Follow the process below to complete an on-device offline update.
+Manually updating is simple.  If you have two microsd cards, copy the update file to the update folder on your second card using your Windows/Mac/Linux PC.  For users that only have a single card installation you will need a USB drive.  Follow the process below to complete an on-device offline update.
 ```
-1. Format a USB stick with ExFAT, FAT32, or ExFAT.
-2. Copy the JELOS update package (.tar) to the USB stick.
+1. Insert a USB stick formatted with ExFAT, FAT32, or ExFAT into your PC.
+2. Copy the JELOS update package (.tar) from our downloads page to the USB stick.
 3. Insert the USB stick into your device.
 4. Open 351Files from the tools menu.
 5. Browse to /var/media/{YourUsbStick}.

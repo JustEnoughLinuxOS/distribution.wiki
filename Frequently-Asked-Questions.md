@@ -66,5 +66,12 @@ Manually updating is simple.  If you have two microsd cards, copy the update fil
 ## What is the difference between the governor performance settings?
 [Interactive mode](https://patchwork.kernel.org/project/linux-pm/patch/1445967059-6897-1-git-send-email-czoborbalint@gmail.com/) ramps up faster than `ondemand`
 
+Performance mode may help to resolve game stuttering issues  
+
+## My game has slowdown and stuttering issues. What can I do to improve performance?
+Try adjusting settings within the emulator, either retroarch core or standalone emulator configuration menu. Search online to check for recommended settings that others may have determined.
+
+Try adjusting [governor performance settings](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines#what-is-the-difference-between-the-governor-performance-settings)
+
 ## Where are log files stored?
 `/var/log/`

@@ -71,7 +71,7 @@ Performance mode may help to resolve game stuttering issues
 ## My game has slowdown and stuttering issues. What can I do to improve performance?
 Try adjusting settings within the emulator, either retroarch core or standalone emulator configuration menu. Search online to check for recommended settings that others may have determined.
 
-Try adjusting [governor performance settings](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines#what-is-the-difference-between-the-governor-performance-settings)
+Try adjusting [governor performance settings](https://github.com/JustEnoughLinuxOS/distribution/wiki/Frequently-Asked-Questions#what-is-the-difference-between-the-governor-performance-settings)
 
 ## Where are log files stored?
 `/var/log/`

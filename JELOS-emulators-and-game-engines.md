@@ -252,6 +252,11 @@
 ```virtualboy```</td><td>.vb .VB .zip .ZIP .7z .7Z</td><td></td>
   </tr>
   <tr>
+    <td>Wii/GameCube</td><td>Dolphin SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
+
+```wii```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/>Dolphin faq</a></td>
+  </tr>
+  <tr>
     <td>Panasonic</td><td>3DO</td><td>RA: <a href="https://docs.libretro.com/library/opera"><strong>(opera)</strong></a></td><td>
 
 ```3do```</td><td>.iso .ISO .bin .BIN .chd .CHD .cue .CUE</td><td><a href="https://docs.libretro.com/library/opera/#bios">opera</a></td>

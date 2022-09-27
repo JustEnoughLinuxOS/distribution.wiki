@@ -154,7 +154,7 @@
 ```tg16cd```</td><td>.cue .CUE .ccd .CCD .chd .CHD .toc .TOC .m3u .M3U</td><td><a href="https://docs.libretro.com/library/beetle_pce_fast/#bios">beetle_pce_fast</a>, <a href="https://docs.libretro.com/library/beetle_sgx/#bios">beetle_supergrafx</a></td>
   </tr>
   <tr>
-    <td rowspan="21" valign="top">Nintendo</td><td>Famicom</td><td>RA: <a href="https://docs.libretro.com/library/fceumm">fceumm</a>, <a href="https://docs.libretro.com/library/nestopia_ue"><strong>(nestopia)</strong></a>, <a href="https://docs.libretro.com/library/quicknes/">quicknes</a></td><td>
+    <td rowspan="22" valign="top">Nintendo</td><td>Famicom</td><td>RA: <a href="https://docs.libretro.com/library/fceumm">fceumm</a>, <a href="https://docs.libretro.com/library/nestopia_ue"><strong>(nestopia)</strong></a>, <a href="https://docs.libretro.com/library/quicknes/">quicknes</a></td><td>
 
 ```famicom```</td><td>.nes .NES .unif .UNIF .unf .UNF .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/nestopia_ue/#bios">nestopia</a>, <a href="https://docs.libretro.com/library/fceumm/#bios">fceumm</a></td>
   </tr>
@@ -197,6 +197,11 @@
     <td>Game Boy Color (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a></td><td>
 
 ```gbch```</td><td>.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
+  </tr>
+  <tr>
+    <td>Game Cube</td><td>Dolphin SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
+
+```gamecube```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/>Dolphin faq</a></td>
   </tr>
   <tr>
     <td>MSU-1</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a>, <a href="https://docs.libretro.com/library/beetle_bsnes/">beetle_supafaust</a></td><td>
@@ -252,7 +257,7 @@
 ```virtualboy```</td><td>.vb .VB .zip .ZIP .7z .7Z</td><td></td>
   </tr>
   <tr>
-    <td>Wii/GameCube</td><td>Dolphin SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
+    <td>Wii</td><td>Dolphin SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
 
 ```wii```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/>Dolphin faq</a></td>
   </tr>

@@ -199,7 +199,7 @@
 ```gbch```</td><td>.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
   </tr>
   <tr>
-    <td>Game Cube</td><td>Dolphin SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
+    <td>Game Cube</td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
 
 ```gamecube```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
   </tr>
@@ -257,7 +257,7 @@
 ```virtualboy```</td><td>.vb .VB .zip .ZIP .7z .7Z</td><td></td>
   </tr>
   <tr>
-    <td>Wii</td><td>Dolphin SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
+    <td>Wii</td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
 
 ```wii```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
   </tr>
@@ -354,7 +354,7 @@
 ```ngpc```</td><td>.ngc .NGC .zip .ZIP .7z .7Z</td><td></td>
   </tr>
   <tr>
-    <td rowspan="5" valign="top">Sony</td><td>PlayStation</td><td>RA: <a href="https://docs.libretro.com/library/pcsx_rearmed"><strong>(pcsx_rearmed)</strong></a>, <a href="https://github.com/libretro/swanstation">swanstation</a></td><td>
+    <td rowspan="6" valign="top">Sony</td><td>PlayStation</td><td>RA: <a href="https://docs.libretro.com/library/pcsx_rearmed"><strong>(pcsx_rearmed)</strong></a>, <a href="https://github.com/libretro/swanstation">swanstation</a></td><td>
 
 ```psx```</td><td>.bin .BIN .cue .CUE .img .IMG .mdf .MDF .pbp .PBP .toc .TOC .cbn .CBN .m3u .M3U .ccd .CCD .chd .CHD .iso .ISO</td><td><a href="https://docs.libretro.com/library/pcsx_rearmed/#bios">pcsx_rearmed</a></td>
   </tr>
@@ -373,6 +373,11 @@
   </tr>
   <tr>
     <td>RA: <a href="https://docs.libretro.com/library/ppsspp">ppsspp</a></td><td><a href="https://docs.libretro.com/library/ppsspp/#bios">ppsspp</a></td>
+  </tr>
+  <tr>
+    <td>PlayStation 2</td><td>SA: <a href="https://github.com/pcsx2/pcsx2"><strong>(pcsx2 sa)</strong></a></td><td>
+
+```ps2```</td><td>.iso .ISO .mdf .MDF .nrg .NRG .bin .BIN .img .IMG .dump .DUMP .gz .GZ .cso .CSO .chd .CHD</td><td><a href="https://pcsx2.net/compat/">Compatability List</a></td>
   </tr>
   <tr>
     <td>Watara</td><td>Watara Supervision</td><td>RA: <a href="https://store.steampowered.com/app/1844930/RetroArch__Potator"><strong>(potator)</strong></a></td><td>

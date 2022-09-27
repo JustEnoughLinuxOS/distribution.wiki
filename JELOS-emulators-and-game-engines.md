@@ -201,7 +201,7 @@
   <tr>
     <td>Game Cube</td><td>Dolphin SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
 
-```gamecube```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/>Dolphin faq</a></td>
+```gamecube```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
   </tr>
   <tr>
     <td>MSU-1</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a>, <a href="https://docs.libretro.com/library/beetle_bsnes/">beetle_supafaust</a></td><td>
@@ -259,7 +259,7 @@
   <tr>
     <td>Wii</td><td>Dolphin SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td>
 
-```wii```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/>Dolphin faq</a></td>
+```wii```</td><td>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
   </tr>
   <tr>
     <td>Panasonic</td><td>3DO</td><td>RA: <a href="https://docs.libretro.com/library/opera"><strong>(opera)</strong></a></td><td>

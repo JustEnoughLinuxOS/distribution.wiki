@@ -18,7 +18,7 @@
   * Back 60s: L2
   * Brightness Up: Fn+Vol-Up
   * Brightness Down: Fn+Vol-Down
-> RG351P, RG552, and Win600 use R2 rather than FN + Vol-Up/Down for brightness.
+> RG552, and Win600 use R2 rather than FN + Vol-Up/Down for brightness.
 
 [Reference](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/jelos/profile.d/98-jslisten)
 

@@ -199,6 +199,7 @@ R1 (shoulder) z
 L2 (trigger)  l
 R2 (trigger)  r
 LEFT ANALOG   analog stick
+START+SELECT+L1+R1  exit emulator
 ```
 </td>
   </tr>

@@ -1,6 +1,8 @@
 # Configuring Rclone in JELOS
 JELOS now supports mounting cloud volumes, and backing up and restoring save games and save states to your cloud provider.  Using Rclone is easy, however configuration must be performed manually before it will function correctly.
 
+rclone.cfg is stored in `/storage/.config/rclone/rclone.conf` and can be copied from another device but only after the destination device has booted into Jelos (so copy to secondary sd, boot device, launch 351files, copy from there to proper path above)
+
 ## Setup Rclone
 ### Credentialed Access
 To set up rclone, open an ssh connection to your handheld using PowerShell ssh, putty, or ssh on Linux and Mac.

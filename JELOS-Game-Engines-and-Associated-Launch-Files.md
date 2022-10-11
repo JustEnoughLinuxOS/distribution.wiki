@@ -59,10 +59,11 @@ Example: `/storage/.config/scummvm/games/Beneath a Steel Sky (sky).scummvm` cont
 > Note: to display metadata and media within EmuStation, put `gamelist.xml` in `/storage/.config/scummvm/games` and media into relevant subfolders (e.g. `/storage/.config/scummvm/games/media` folder with `boxart`, `images` and `videos` subfolders)
 
 ## .ecwolf files
-These files must be created for each Wolfenstein 3D compatible game. The file contains `DATA` variable with the extension of the game files and `PK3` variables for each separate package file to load. `PK3` variables must be sequentially numbered with **_1**, **_2** etc.
+These files must be created for each Wolfenstein 3D compatible game. The file contains `PATH` variable that points to the subfolder containing the game's game files, `DATA` variable with the extension of the game files and `PK3` variables for each separate package file to load. `PK3` variables must be sequentially numbered with **_1**, **_2** etc.
 
 Example: `/storage/roms/ecwolf/wolfenstein3d.ecwolf` contains
 ```
+PATH=Wolfenstein 3D
 DATA=WL6
 PK3_1=/storage/roms/ecwolf/ecwolf.pk3
 -- end --
@@ -76,8 +77,9 @@ where the Wolfenstein 3D game files have extension **.WL6**
 
 Example: `/storage/roms/ecwolf/spear of destiny.ecwolf` contains
 ```
+PATH=SOD
 DATA=SOD
-PK3_1=/storage/roms/ecwolf/ecwolf.pk3
+PK3_1=/storage/roms/ecwolf/SOD/ecwolf.pk3
 -- end --
 ```
 where the Spear of Destiny game files have extension **.SOD**

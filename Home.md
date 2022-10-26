@@ -8,9 +8,25 @@ Just Enough Linux Operating System (JELOS) is a community developed Linux distri
 * Provides RetroArch, a variety of cores, Stand Alone Emulators, PortMaster, and ThemeMaster.
 * Supports FAT32, ExFAT, and EXT4 file systems on removable storage (slot/device #2).
 * 2.4GHz and 5GHz 802.11 A/B/G/N/AC WIFI support.
+* Utilizes a single codebase for all supported devices.
 * Online update capability for easy access to stable or development builds.
-* Support for the Anbernic WIN600, RG552, RG503, RG353P, RG353V, RG351P/M, RG351MP, RG351V.
 * Developed by a small, friendly community.
+
+## Device Support
+JELOS supports a variety of ARM and Intel/AMD based devices.  
+| Manufacturer | Device | Architecture |
+|--|--|--|
+|Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|
+||RG552|Rockchip RK3399 (ARM)|
+||RG503|Rockchip RK3566 (ARM)|
+||RG353P|Rockchip RK3566 (ARM)|
+||RG353V|Rockchip RK3566 (ARM)|
+||RG351P/M|Rockchip RK3326 (ARM)|
+||RG351V|Rockchip RK3326 (ARM)|
+||RG351MP|Rockchip RK3326 (ARM)|
+|Atari|VCS|AMD Ryzen R1606G (x86_64)|
+
+> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices.
 
 ## Licenses
 JELOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.

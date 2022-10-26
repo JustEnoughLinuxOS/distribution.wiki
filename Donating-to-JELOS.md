@@ -21,8 +21,8 @@ RandomDent operates as the primary build node for self-hosted GitHub actions. Th
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|
-| randomdent | i7-7600HQ | 4c/8t | 16GB DDR4 | 500GB SSD + 1TB (NAS) | GitHub Runner |
-| trillian | i5-8250U | 4c/8t | 16GB DDR4 | 500GB SSD + 1TB (NAS) | Local Development |
+| randomdent | i7-6700HQ | 4c/8t | 16GB DDR4 | 500GB SSD + 4TB NAS | GitHub Runner |
+| trillian | i5-8250U | 4c/8t | 16GB DDR4 | 500GB SSD + 4TB NAS | Local Development |
 
 ## Project and Web Hosting
 GitHub serves our release packages, as well as our WIKI.  Our domain, https://www.jelos.org is hosted with GitHub pages and is a simple WIKI redirect.  Currently, JELOS does not take advantage of functionality that requires a paid GitHub plan.

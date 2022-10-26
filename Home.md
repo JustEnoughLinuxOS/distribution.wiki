@@ -14,17 +14,17 @@ Just Enough Linux Operating System (JELOS) is a community developed Linux distri
 
 ## Device Support
 JELOS supports a variety of ARM and Intel/AMD based devices.  
-| Manufacturer | Device | Architecture |
-|--|--|--|
-|Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|
-||RG552|Rockchip RK3399 (ARM)|
-||RG503|Rockchip RK3566 (ARM)|
-||RG353P|Rockchip RK3566 (ARM)|
-||RG353V|Rockchip RK3566 (ARM)|
-||RG351P/M|Rockchip RK3326 (ARM)|
-||RG351V|Rockchip RK3326 (ARM)|
-||RG351MP|Rockchip RK3326 (ARM)|
-|Atari|VCS|AMD Ryzen R1606G (x86_64)|
+| Manufacturer | Device | CPU / Architecture | Kernel | GPU driver | Interface |
+|--|--|--|--|--|--|
+|Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeon|Weston + EmulationStation|
+||RG552|Rockchip RK3399 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+||RG503|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+||RG353P|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+||RG353V|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+||RG351P/M|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351V|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351MP|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+|Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeon|Weston + EmulationStation|
 
 > While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices.
 

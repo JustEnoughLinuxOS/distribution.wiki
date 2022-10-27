@@ -617,8 +617,6 @@
 
 # Retrieving Emulator and Core Details for JELOS
 
-<a href="https://github.com/JustEnoughLinuxOS/distribution/tree/main/packages/jelos/package.mk#L23">JELOS package list</a> 
-
 <a href="https://github.com/JustEnoughLinuxOS/distribution/tree/main/packages/ui/emulationstation/config/common/es_systems.cfg">List of EmulationStation emulation cores and rom extensions</a>
 
 <a href="https://github.com/JustEnoughLinuxOS/distribution/tree/main/packages/games">JELOS emulators and libretro cores</a>

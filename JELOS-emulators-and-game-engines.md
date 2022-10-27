@@ -159,9 +159,12 @@
 ```tg16cd```</td><td>.cue .CUE .ccd .CCD .chd .CHD .toc .TOC .m3u .M3U</td><td><a href="https://docs.libretro.com/library/beetle_pce_fast/#bios">beetle_pce_fast</a>, <a href="https://docs.libretro.com/library/beetle_sgx/#bios">beetle_supergrafx</a></td>
   </tr>
   <tr>
-    <td rowspan="25" valign="top">Nintendo</td><td>DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a>, <a href="https://www.drastic-ds.com">Drastic (requires separate install)</a></td><td>
+    <td rowspan="25" valign="top">Nintendo</td><td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a></td><td rowspan=2>
 
-```nds```</td><td>.nds .zip .NDS .ZIP .7z</td><td><a href="https://docs.libretro.com/library/melonds/#bios">melonDS</a>, <a href="https://www.drastic-ds.com/viewtopic.php?f=4&t=2">Drastic faq</a></td>
+```nds```</td><td rowspan=2>.nds .zip .NDS .ZIP .7z</td><td><a href="https://docs.libretro.com/library/melonds/#bios">melonDS</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://www.drastic-ds.com">Drastic (requires separate install)</a></td><td><a href="https://www.drastic-ds.com/viewtopic.php?f=4&t=2">Drastic faq</a></td>
   </tr>
   <tr>
     <td>Famicom</td><td>RA: <a href="https://docs.libretro.com/library/fceumm">fceumm</a>, <a href="https://docs.libretro.com/library/nestopia_ue"><strong>(nestopia)</strong></a>, <a href="https://docs.libretro.com/library/quicknes/">quicknes</a></td><td>

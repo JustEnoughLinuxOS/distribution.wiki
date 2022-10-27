@@ -623,7 +623,7 @@
 
 <a href="https://github.com/JustEnoughLinuxOS/distribution/tree/main/packages/games">JELOS emulators and libretro cores</a>
 
-## Retrieving list of all cores using Linux terminal
+Retrieving list of all cores using Linux terminal
 ```
 ls -l /tmp/cores/*so
 ```

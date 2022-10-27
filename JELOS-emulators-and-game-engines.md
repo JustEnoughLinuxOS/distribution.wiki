@@ -59,7 +59,7 @@
 ```game settings, missing bios``` </th>
   </tr>
   <tr>
-    <td rowspan="4" valign="top">Atari</td><td>Atari 2600</td><td>RA: <a href="https://docs.libretro.com/library/stella/">stella</a>, <strong>(stella2014)</strong></td><td>
+    <td rowspan="5" valign="top">Atari</td><td>Atari 2600</td><td>RA: <a href="https://docs.libretro.com/library/stella/">stella</a>, <strong>(stella2014)</strong></td><td>
 
 ```atari2600```</td><td>.a26 .A26 .bin .BIN .zip .ZIP .7z .7Z</td><td></td>
   </tr>
@@ -77,6 +77,11 @@
     <td>Lynx</td><td>RA: <a href="https://docs.libretro.com/library/handy"><strong>(handy)</strong></a>, <a href="https://docs.libretro.com/library/beetle_lynx">beetle_lynx</a></td><td>
 
 ```atarilynx```</td><td>.lnx .LNX .o .O .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/handy/#bios">handy</a>, <a href="https://docs.libretro.com/library/beetle_lynx/#bios">beetle_lynx</a></td>
+  </tr>
+  <tr>
+    <td>Jaguar</td><td>RA: <a href="https://docs.libretro.com/library/virtual_jaguar/"><strong>(virtual jaguar)</strong></a>
+
+```atarilynx```</td><td>.j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG</td><td></td>
   </tr>
   <tr>
     <td rowspan="3" valign="top">Bandai</td><td>SuFami Turbo</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a></td><td>

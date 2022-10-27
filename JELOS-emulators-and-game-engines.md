@@ -74,14 +74,14 @@
 ```atari7800```</td><td>.a78 .A78 .bin .BIN .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/prosystem/#bios">prosystem</a></td>
   </tr>
   <tr>
+    <td>Jaguar</td><td>RA: <a href="https://docs.libretro.com/library/virtual_jaguar/"><strong>(virtual jaguar)</strong></a></td><td>
+
+```atarijaguar```</td><td>.j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG</td><td></td>
+  </tr>
+  <tr>
     <td>Lynx</td><td>RA: <a href="https://docs.libretro.com/library/handy"><strong>(handy)</strong></a>, <a href="https://docs.libretro.com/library/beetle_lynx">beetle_lynx</a></td><td>
 
 ```atarilynx```</td><td>.lnx .LNX .o .O .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/handy/#bios">handy</a>, <a href="https://docs.libretro.com/library/beetle_lynx/#bios">beetle_lynx</a></td>
-  </tr>
-  <tr>
-    <td>Jaguar</td><td>RA: <a href="https://docs.libretro.com/library/virtual_jaguar/"><strong>(virtual jaguar)</strong></a></td>
-
-```atarijaguar```</td><td>.j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG</td><td></td>
   </tr>
   <tr>
     <td rowspan="3" valign="top">Bandai</td><td>SuFami Turbo</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a></td><td>

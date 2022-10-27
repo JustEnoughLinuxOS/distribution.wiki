@@ -79,9 +79,9 @@
 ```atarilynx```</td><td>.lnx .LNX .o .O .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/handy/#bios">handy</a>, <a href="https://docs.libretro.com/library/beetle_lynx/#bios">beetle_lynx</a></td>
   </tr>
   <tr>
-    <td>Jaguar</td><td>RA: <a href="https://docs.libretro.com/library/virtual_jaguar/"><strong>(virtual jaguar)</strong></a>
+    <td>Jaguar</td><td>RA: <a href="https://docs.libretro.com/library/virtual_jaguar/"><strong>(virtual jaguar)</strong></a></td>
 
-```atarilynx```</td><td>.j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG</td><td></td>
+```atarijaguar```</td><td>.j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG</td><td></td>
   </tr>
   <tr>
     <td rowspan="3" valign="top">Bandai</td><td>SuFami Turbo</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a></td><td>

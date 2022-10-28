@@ -212,7 +212,7 @@
 ```gbch```</td><td>.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Game Cube</td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
+    <td rowspan="2" valign="top">Game Cube <a href="https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines/_edit#emulation-support-across-devices">*</a></td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
 
 ```gamecube```</td><td rowspan=2>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
   </tr>
@@ -273,9 +273,9 @@
 ```virtualboy```</td><td>.vb .VB .zip .ZIP .7z .7Z</td><td></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Wii</td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan="2">
+    <td rowspan="2" valign="top">Wii <a href="https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines/_edit#emulation-support-across-devices">*</a></td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
 
-```wii```</td><td rowspan="2">.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
+```Wii```</td><td rowspan=2>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
   </tr>
   <tr>
     <td>RA: <a href="https://docs.libretro.com/library/dolphin/">dolphin</a></td><td><a href="https://docs.libretro.com/library/dolphin/#bios">dolphin</a></td>
@@ -394,7 +394,7 @@
     <td>RA: <a href="https://docs.libretro.com/library/ppsspp">ppsspp</a></td><td><a href="https://docs.libretro.com/library/ppsspp/#bios">ppsspp</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">PlayStation 2</td><td>SA: <a href="https://github.com/pcsx2/pcsx2"><strong>(pcsx2 sa)</strong></a></td><td rowspan="2">
+    <td rowspan="2" valign="top">PlayStation 2 <a href="https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines/_edit#emulation-support-across-devices">*</a></td><td>SA: <a href="https://github.com/pcsx2/pcsx2"><strong>(pcsx2 sa)</strong></a></td><td rowspan="2">
 
 ```ps2```</td><td rowspan="2">.iso .ISO .mdf .MDF .nrg .NRG .bin .BIN .img .IMG .dump .DUMP .gz .GZ .cso .CSO .chd .CHD</td><td><a href="https://pcsx2.net/compat/">Compatability List</a></td>
   </tr>
@@ -633,3 +633,6 @@ Retrieve details of selected core by viewing core info file (e.g. yabasanshiro)
 ```
 cat /tmp/cores/yabasanshiro_libretro.info  
 ```
+
+# Emulation Support Across Devices
+Support for Game Cube, Wii, PS2, and 3DS is not available on all devices.  Please see the [emulation virtual package source code](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/virtual/emulators/package.mk) for current availability.

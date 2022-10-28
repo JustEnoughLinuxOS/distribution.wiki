@@ -8,6 +8,8 @@
   * If you send us devices and source code, we'll consider it.  Reach out to us on Discord to get started.
 ## What if you stop working on JELOS?
   * I don't expect that to happen, however JELOS is an Open Source project hosted here on GitHub which means the source code is readily available for anyone in the world to pick up and continue where we left off.  Our [license model](https://tldrlegal.com/license/apache-license-2.0-(apache-2.0)) allows for this to happen by providing and encouraging redistribution ([freedom 2](https://www.gnu.org/philosophy/free-sw.en.html#four-freedoms)) and the right to distribute a modified version ([freedom 3](https://www.gnu.org/philosophy/free-sw.en.html#four-freedoms)).  JELOS only prohibits commercial use through our branding which is licensed by the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-sharealike-4.0-international-(cc-by-nc-sa-4.0)).
+## No sound on your RG353V?
+* Enable RG353V mode in System Settings.
 ## How can I disable root password rotation?
   * Password rotation can be disabled in the System Settings menu.  Once committed the root password may be edited in the same menu.
   * To set the root password over ssh and keep it in sync with EmulationStation, use ```setrootpass mynewpassword```.

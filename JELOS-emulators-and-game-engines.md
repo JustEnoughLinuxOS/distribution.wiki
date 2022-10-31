@@ -159,7 +159,7 @@
 ```tg16cd```</td><td>.cue .CUE .ccd .CCD .chd .CHD .toc .TOC .m3u .M3U</td><td><a href="https://docs.libretro.com/library/beetle_pce_fast/#bios">beetle_pce_fast</a>, <a href="https://docs.libretro.com/library/beetle_sgx/#bios">beetle_supergrafx</a></td>
   </tr>
   <tr>
-    <td rowspan="25" valign="top">Nintendo</td><td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a></td><td rowspan=2>
+    <td rowspan="26" valign="top">Nintendo</td><td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a></td><td rowspan=2>
 
 ```nds```</td><td rowspan=2>.nds .zip .NDS .ZIP .7z</td><td><a href="https://docs.libretro.com/library/melonds/#bios">melonDS</a></td>
   </tr>

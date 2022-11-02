@@ -20,8 +20,10 @@ JELOS supports a variety of ARM and Intel/AMD based devices.
 ||RG552|Rockchip RK3399 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 ||RG503|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 ||RG353P|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+||RG353M|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 ||RG353V|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG351P/M|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351P|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351M|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 ||RG351V|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 ||RG351MP|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 |Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|

@@ -19,6 +19,21 @@
 ```atomiswave```</td><td>.lst .LST .bin .BIN .dat .DAT .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/flycast/#bios">flycast</a></td>
   </tr>
   <tr>
+    <td valign="top">Capcom PlaySystem 1</td><td valign="top">Capcom</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td>
+
+```cps1```</td><td valign="top">.zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
+  </tr>
+  <tr>
+    <td valign="top">Capcom PlaySystem 2</td><td valign="top">Capcom</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td>
+
+```cps2```</td><td valign="top">.zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
+  </tr>
+  <tr>
+    <td valign="top">Capcom PlaySystem 3</td><td valign="top">Capcom</td><td>RA: <a href="https://docs.libretro.com/library/mame2003_plus"><strong>(mame2003_plus)</strong></a>, <a href="https://github.com/libretro/mame2000-libretro">mame2000</a>, <a href="https://docs.libretro.com/library/mame_2010">mame2010</a>, <a href="https://github.com/libretro/mame2015-libretro">mame2015</a>, <a href="https://github.com/libretro/mame">mame</a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a>, <a href="https://github.com/libretro/fbalpha2012">fbalpha2012</a></td><td>
+
+```cps3```</td><td valign="top">.zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
+  </tr>
+  <tr>
     <td rowspan=2 valign="top">Daphne</td><td rowspan=2 valign="top">Various</td><td>RA: <a href="https://github.com/libretro/daphne">daphne</a></td><td rowspan=2>
 
 ```daphne```</td><td rowspan="2" valign="top">.daphne .DAPHNE <br /> <a href="https://retrogamecorps.com/2021/01/20/guide-daphne-on-the-rg351p-and-rg350-devices/">RGC guide</a></td><td rowspan="2"><a href="https://github.com/libretro/daphne#game-compatibility-at-initial-commit">daphne</a></td>

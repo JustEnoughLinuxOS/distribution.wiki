@@ -2,11 +2,13 @@
 * [Hotkey Enable](https://docs.libretro.com/guides/input-and-controls/#hotkey-controls): Select (Hold)
   * Exit: Start (Press Twice)
   * Menu: X
+  * Favorite: Hold X
   * Show/Hide FPS: Y
   * Save State: R1
   * Load State: L1
   * Rewind: L2
   * Fast-Forward Toggle: R2
+> Note: X and Y are reversed on some devices, this is normal behavior.
 
 # Global Hotkeys
   * Pause: Start

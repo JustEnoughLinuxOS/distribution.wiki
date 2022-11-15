@@ -80,11 +80,13 @@ limitations under the License.
 * Hotkey Enable: Select (Hold)
   * Exit: Start (Press Twice)
   * Menu: X
+  * Favorite: Hold X
   * Show/Hide FPS: Y
   * Save State: R1
   * Load State: L1
   * Rewind: L2
   * Fast-Forward Toggle: R2
+> Note: X and Y are reversed on some devices, this is normal behavior.
 
 ## Global [Hotkeys](https://github.com/JustEnoughLinuxOS/distribution/wiki/Hotkeys)
   * Pause: Start

@@ -2,16 +2,6 @@
 #
 Just Enough Linux Operating System (JELOS) is a community developed Linux distribution for handheld gaming devices.  Our goal is to produce an operating system that has the features and capabilities that we need, and to have fun as we develop it.
 
-## Features
-* A 64bit Linux Operating System.
-* An easy to use interface using EmulationStation
-* Provides RetroArch, a variety of cores, Stand Alone Emulators, PortMaster, and ThemeMaster.
-* Supports FAT32, ExFAT, and EXT4 file systems on removable storage (slot/device #2).
-* 2.4GHz and 5GHz 802.11 A/B/G/N/AC WIFI support.
-* Utilizes a single codebase for all supported devices.
-* Online update capability for easy access to stable or development builds.
-* Developed by a small, friendly community.
-
 ## Device Support
 JELOS supports a variety of ARM and Intel/AMD based devices.  
 | Manufacturer | Device | CPU / Architecture | Kernel | GL driver | Interface |

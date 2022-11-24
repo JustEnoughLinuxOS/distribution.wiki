@@ -3,7 +3,7 @@
 Just Enough Linux Operating System (JELOS) is a community developed Linux distribution for handheld gaming devices.  Our goal is to produce an operating system that has the features and capabilities that we need, and to have fun as we develop it.
 
 ## Device Support
-JELOS supports a variety of ARM and Intel/AMD based devices.  
+JELOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.  
 | Manufacturer | Device | CPU / Architecture | Kernel | GL driver | Interface |
 |--|--|--|--|--|--|
 |Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
@@ -12,15 +12,13 @@ JELOS supports a variety of ARM and Intel/AMD based devices.
 ||RG353P|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 ||RG353M|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 ||RG353V|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG351P<sup>1</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351M<sup>1</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351V<sup>1</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351MP<sup>1</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351P<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351M<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351V<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351MP<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 |Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 
-> <sup>*</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices.
-
-> <sup>1</sup> support for these devices has been deprecated and will be dropped in the future.
+> <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices.  <sup>2</sup> support for these devices has been deprecated and will be dropped in the future.
 
 ## Licenses
 JELOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.

@@ -16,8 +16,8 @@ JELOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 ||RG351M<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 ||RG351V<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 ||RG351MP<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-|Powkiddy|RGB20S<sup>3</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 |Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|Powkiddy|RGB20S<sup>3</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 
 > <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices.  <sup>2</sup> Support for these devices has been deprecated and will be dropped in the future.  <sup>3</sup> Requires building a development version of JELOS.
 

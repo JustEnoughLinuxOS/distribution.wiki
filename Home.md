@@ -17,10 +17,10 @@ JELOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 ||RG351V|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 ||RG351MP|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 |Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-|AYANEO|Air / Air Pro<sup>2</sup>|Amd Ryzen 5 5560U / AMD Ryzen 7 5825U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-|Powkiddy|RGB20S<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+|AYANEO|Air / Air Pro|Amd Ryzen 5 5560U / AMD Ryzen 7 5825U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|Powkiddy|RGB20S|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 
-> <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices.  <sup>2</sup> Requires building a development version of JELOS.
+> <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices.
 
 ## Licenses
 JELOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.

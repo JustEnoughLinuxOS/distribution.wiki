@@ -1,3 +1,6 @@
+# Hotkey Auto-configuration
+By default JELOS will detect your controller and configure RetroArch hotkeys automatically.  If this behavior is not desired it can be disabled in the System Settings menu by disabling the "AUTOCONFIGURE RETROARCH HOTKEYS" option.
+
 # RetroArch Hotkeys
 * [Hotkey Enable](https://docs.libretro.com/guides/input-and-controls/#hotkey-controls): Select (Hold)
   * Exit: Start (Press Twice)

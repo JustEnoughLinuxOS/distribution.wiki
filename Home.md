@@ -7,20 +7,20 @@ JELOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 | Manufacturer | Device | CPU / Architecture | Kernel | GL driver | Interface |
 |--|--|--|--|--|--|
 |Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-||RG552|Rockchip RK3399 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
-||RG503|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG353P|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG353M|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG353V|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG351P|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351M|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351V|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351MP|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG552<sup>2</sup>|Rockchip RK3399 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+||RG503<sup>2</sup>|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+||RG353P<sup>2</sup>|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+||RG353M<sup>2</sup>|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+||RG353V<sup>2</sup>|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+||RG351P<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351M<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351V<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+||RG351MP<sup>2</sup>|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 |Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 |AYANEO|Air / Air Pro|Amd Ryzen 5 5560U / AMD Ryzen 7 5825U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 |Powkiddy|RGB20S|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 
-> <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices.
+> <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices. <sup>2</sup> Support for Anbernic's ARM devices has been deprecated and will be removed from the source tree in the future.
 
 ## Licenses
 JELOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.

@@ -7,7 +7,6 @@ JELOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 | Manufacturer | Device | CPU / Architecture | Kernel | GL driver | Interface |
 |--|--|--|--|--|--|
 |Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-||RG552<sup>2</sup>|Rockchip RK3399 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 ||RG503<sup>2</sup>|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 ||RG353P<sup>2</sup>|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 ||RG353M<sup>2</sup>|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|

@@ -5,7 +5,10 @@
 ## Which emulators and game engines are supported by JELOS?
   * [See JELOS emulators and game engines](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines)
 ## Will you support my device?
-  * If you send us devices and source code, we'll consider it.  Reach out to us on Discord to get started.
+We have a few requirements, if you meet them we will consider supporting your device.  Adding support is best effort, and not guaranteed.  Reach out to us on Discord to get started.
+  * We require a development kit for each member of the team who will be working to support your device.
+  * We require access to your kernel and boot loader source code, and the ability to publish it at our leisure.  This is non-negotiable.
+  * We require access to your technical documentation and support resources for assistance if needed.
 ## What if you stop working on JELOS?
   * I don't expect that to happen, however JELOS is an Open Source project hosted here on GitHub which means the source code is readily available for anyone in the world to pick up and continue where we left off.  Our [license model](https://tldrlegal.com/license/apache-license-2.0-(apache-2.0)) allows for this to happen by providing and encouraging redistribution ([freedom 2](https://www.gnu.org/philosophy/free-sw.en.html#four-freedoms)) and the right to distribute a modified version ([freedom 3](https://www.gnu.org/philosophy/free-sw.en.html#four-freedoms)).  JELOS only prohibits commercial use through our branding which is licensed by the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-sharealike-4.0-international-(cc-by-nc-sa-4.0)).
 ## I have a device with single storage and I can't see the games partition in Windows or macOS.
@@ -14,12 +17,8 @@
     * Mac users can connect by selecting "Go" from the Finder menu, followed by "Connect to Server", then enter ```smb://handheld``` or ```smb://device IP address```.
   * Log in as root.  The root password is required for access which can be found in the system menu.
 ## I'm using an Intel or AMD based device and I have no sound.
-  * Press Start, select System Settings, and then try choosing a new audio output path.
+  * Press Start, select System Settings, and then try choosing a new audio output device, save, then choose an available audio path.
   * On some devices it is necessary to override the way that JELOS loads modules to allow audio output to work.  If you've tested all audio output paths and you still have no sound, log in over ssh and run the following commands (your system will be rebooted).
-```
-touch /storage/.config/modprobe.d/alsa-base.conf
-reboot
-```
 ## I want to add games to my internal storage or first microsd and see them in my EmulationStation games list.
   * A custom facility has been added to JELOS to enable things such as this, to use it add a script to /storage/.config/autostart to create a bind mount and add your games to the directory on your primary SD card.  They will appear in ES after a restart of the ES service or a reboot.  To create a bind mount, use the example below, changing as necessary.
     * This example uses file name 001-bind.
@@ -50,15 +49,8 @@ chmod 0755 /storage/.config/autostart/001-bind
 ## Where do I put music files to enable background music within emulationstation (while browsing my game library)?
 `/storage/roms/BGM`
 
-## What is the difference between the governor performance settings?
-[Interactive mode](https://patchwork.kernel.org/project/linux-pm/patch/1445967059-6897-1-git-send-email-czoborbalint@gmail.com/) ramps up faster than `ondemand`
-
-Performance mode may help to resolve game stuttering issues  
-
 ## My game has slowdown and stuttering issues. What can I do to improve performance?
-Try adjusting settings within the emulator, either retroarch core or standalone emulator configuration menu. First make sure that rewind is disabled.  Search online to check for recommended settings that others may have determined.
-
-Try adjusting [governor performance settings](https://github.com/JustEnoughLinuxOS/distribution/wiki/Frequently-Asked-Questions#what-is-the-difference-between-the-governor-performance-settings)
+First make sure you do not have a TDP configured that is too low for your emulator to function correctly.  Next, try adjusting settings within the emulator, either retroarch core or standalone emulator configuration menu. First make sure that rewind is disabled.  Search online to check for recommended settings that others may have determined.
 
 ## Where are log files stored?
 `/var/log/`

@@ -560,22 +560,6 @@
     <th align="left">Game Engine</th><th align="left">Manufacturer</th><th align="left">Core</th><th align="left">Rom Folder</th><th align="left">Extensions</th><th>Game Data</th>
   </tr>
   <tr>
-    <td>Build Engine</td><td>3D Realms</td><td>SA: <a href="https://raze.zdoom.org/about"><strong>(raze)</strong></a></td><td>
-
-```build```</td><td>[.build](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-Game-Engines-and-Associated-Launch-Files#build-files)</td><td><a href="https://zdoom.org/wiki/Raze#Supported_games">Supported games</a></td>
-  </tr>
-  <tr>
-    <td rowspan=3>Doom</td><td rowspan=3>id Software</td><td>SA: <a href="https://github.com/coelckers/gzdoom"><strong>(gzdoom)</strong></a></td><td rowspan=3>
-
-```doom```</td><td rowspan=3>[.doom](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-Game-Engines-and-Associated-Launch-Files#doom-files)</td><td rowspan=2><a href="https://zdoom.org/wiki/IWAD">IWAD</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://github.com/drfrag666/gzdoom">lzdoom</a></td>
-  </tr>
-  <tr>
-    <td>RA: <a href="https://docs.libretro.com/library/prboom/">prboom</a></td><td><a href="https://docs.libretro.com/library/prboom/#bios">prboom</a></td>
-  </tr>
-  <tr>
     <td>EasyRPG</td><td>Various</td><td>RA: <a href="https://docs.libretro.com/library/easyrpg/"><strong>(easyrpg)</strong></a></td><td>
 
 ```easyrpg```</td><td>.zip .ZIP .easyrpg .EASYRPG .ldb .LDB</td><td><a href="https://itch.io/games/made-with-easyrpg">itch.io games</a></td>
@@ -596,11 +580,6 @@
 ```pico-8```</td><td>.sh .p8 .png .SH .P8 .PNG</td><td><a href="https://www.lexaloffle.com/bbs/?cat=7&carts_tab=1#mode=carts&sub=2">Carts</td>
   </tr>
   <tr>
-    <td>Quake</td><td>id Software</td><td>RA: <a href="https://docs.libretro.com/library/tyrquake"><strong>(tyrquake)</strong></a></td><td>
-
-```quake```</td><td>.pak</td><td><a href=https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks>.pak</a></td>
-  </tr>
-  <tr>
     <td rowspan=2>ScummVM</td><td rowspan=2>Various</td><td>RA: <a href="https://docs.libretro.com/library/scummvm/">scummvm</a></td><td rowspan=2>
 
 ```scummvm```</td><td rowspan=2>.sh .SH .svm .SVM [.scummvm](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-Game-Engines-and-Associated-Launch-Files#scummvm-files)</td><td rowspan=2><a href="https://www.scummvm.org/compatibility/">Compatibility</a></td>
@@ -617,16 +596,6 @@
     <td>TIC-80</td><td>Nesbox</td><td>RA: <a href="https://docs.libretro.com/library/tic80/"><strong>(tic80)</strong></a></td><td>
 
 ```tic-80```</td><td>.tic .TIC</td><td><a href="https://tic80.com/play">tic-80 carts</a></td>
-  </tr>
-  <tr>
-    <td>Wolfenstein 3D</td><td>id Software</td><td>SA: <a href="http://maniacsvault.net/ecwolf/wiki/Main_Page"><strong>(ecwolf)</strong></a></td><td>
-
-```ecwolf```</td><td>[.ecwolf](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-Game-Engines-and-Associated-Launch-Files#ecwolf-files)</td><td><a href="http://maniacsvault.net/ecwolf/wiki/Game_data">Game data</a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/christianhaitian/PortMaster/blob/main/README.md">Port Master</a></td><td>Ports</td><td><a href="https://github.com/christianhaitian/PortMaster/wiki">various</a></td><td>
-    
-```ports```</td><td>.sh</td><td><a href="https://github.com/christianhaitian/PortMaster/wiki">various</a></td>
   </tr>
 </table>
 

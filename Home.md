@@ -8,15 +8,15 @@ JELOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |--|--|--|--|--|--|
 |Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 |Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-|AYANEO|Air / Air Pro|Amd Ryzen 5 5560U / AMD Ryzen 7 5825U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-|AYANEO|Ayaneo Founder Edition|Ryzen 5 4500U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-|AYANEO|Ayaneo 2021 / Pro / Retro Power|AMD Ryzen 5 4500U / AMD Ryzen 5 4800U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-|AYANEO|Ayaneo Next / Advance / Pro|Amd Ryzen 5 5560U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-|AYANEO|Ayaneo Geek|AMD Ryzen 7 6800U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-|AYANEO|Ayaneo 2|AMD Ryzen 7 6800U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|AYANEO<sup>2</sup>|Air / Air Pro|Amd Ryzen 5 5560U / AMD Ryzen 7 5825U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|AYANEO<sup>2</sup>|Ayaneo Founder Edition|Ryzen 5 4500U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|AYANEO<sup>2</sup>|Ayaneo 2021 / Pro / Retro Power|AMD Ryzen 5 4500U / AMD Ryzen 5 4800U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|AYANEO<sup>2</sup>|Ayaneo Next / Advance / Pro|Amd Ryzen 5 5560U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|AYANEO<sup>2</sup>|Ayaneo Geek|AMD Ryzen 7 6800U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|AYANEO<sup>2</sup>|Ayaneo 2|AMD Ryzen 7 6800U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 |Orange Pi|Orange Pi 5|Rockchip RK3588S / Mali G610 (ARMv8-A)|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
 
-> <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices including gaming PCs, mini PCs, and laptop computers.
+> <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices including gaming PCs, mini PCs, and laptop computers. <sup>2</sup> To boot JELOS on Ayaneo devices, hold LC and volume up and press the power button.  Select JELOS from the boot menu using the Ayaneo button, and press volume up to boot the distribution.
 
 ## Licenses
 JELOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.

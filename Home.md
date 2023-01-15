@@ -15,10 +15,13 @@ JELOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |AYANEO<sup>2</sup>|Ayaneo Geek|AMD Ryzen 7 6800U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 |AYANEO<sup>2</sup>|Ayaneo 2|AMD Ryzen 7 6800U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 |Orange Pi|Orange Pi 5|Rockchip RK3588S / Mali G610 (ARMv8-A)|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
+|Valve<sup>3</sup>|Steam Deck|AMD Zen 2 / Aerith GPU (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 
 > <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices including gaming PCs, mini PCs, and laptop computers.
 
-> <sup>2</sup> To boot JELOS on Ayaneo devices, hold LC and volume up and press the power button, continue holding LC and volume up until the Ayaneo logo appears.  Select JELOS from the boot menu using the Ayaneo button, and then press volume up to boot the distribution.
+> <sup>2</sup> To boot JELOS on Ayaneo devices, hold LC and volume up and press the power button, continue holding "LC" and volume up until the Ayaneo logo appears.  Select the storage device with JELOS from the boot menu using the Ayaneo button, and then press volume up to boot the distribution.
+
+> <sup>3</sup> Steam Deck support not yet stable.  To boot JELOS on the deck, hold volume down and press the power button.  Select the storage device with JELOS from the list and press the "A" button.
 
 ## Licenses
 JELOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.

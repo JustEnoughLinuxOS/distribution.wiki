@@ -8,7 +8,7 @@ Optimizing for performance will have significant impact on battery life, however
 |All|Moderate|18w|Performance|Unavailable|Off|
 
 ## Optimizing Battery Life
-JELOS includes an enhanced power savings mode which is available in the `System Settings` menu.  This mode tunes your device for power saving, but does not enable options that may affect performance.  The table below provides general recommendations to achieve the best possible battery life.  Additional adjustments may need to be made to individual emulators or games for the best balance of performance and battery life.
+JELOS includes an `Enhanced Power Saving` mode which is available in the `System Settings` menu.  This mode tunes your device for power saving, but does not enable options that may affect performance.  The table below provides general recommendations to achieve the best possible battery life.  Additional adjustments may need to be made to individual emulators or games for the best balance of performance and battery life.
 
 ### Recommended Global Settings
 

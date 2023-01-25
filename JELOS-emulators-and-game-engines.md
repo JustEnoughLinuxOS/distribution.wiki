@@ -174,7 +174,7 @@
 ```tg16cd```</td><td>.cue .CUE .ccd .CCD .chd .CHD .toc .TOC .m3u .M3U</td><td><a href="https://docs.libretro.com/library/beetle_pce_fast/#bios">beetle_pce_fast</a>, <a href="https://docs.libretro.com/library/beetle_sgx/#bios">beetle_supergrafx</a></td>
   </tr>
   <tr>
-    <td rowspan="26" valign="top">Nintendo</td><td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a></td><td rowspan=2>
+    <td rowspan="29" valign="top">Nintendo</td><td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a></td><td rowspan=2>
 
 ```nds```</td><td rowspan=2>.nds .zip .NDS .ZIP .7z</td><td><a href="https://docs.libretro.com/library/melonds/#bios">melonDS</a></td>
   </tr>
@@ -281,9 +281,20 @@
     <td>Satellaview</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a>, <a href="https://docs.libretro.com/library/snes9x_2010">snes9x2010</a>, <a href="https://docs.libretro.com/library/snes9x_2002">snes9x2002</a>, <a href="https://docs.libretro.com/library/snes9x_2005_plus">snes9x2005_plus</a></td><td>
 
 ```satellaview```</td><td>.smc .SMC .fig .FIG .bs .BS .sfc .SFC .bsx .BSX .swc .SWC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/snes9x/#bios">snes9x</a></td>
-  </tr>
+      </tr>
+<tr>
+<td rowspan="1">Switch<a href="https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines/_edit#emulation-support-across-devices">*</a></td>
+<td rowspan="1">SA: <a href="https://github.com/yuzu-emu/yuzu"><strong>(Yuzu)</strong></a></td>
+<td rowspan="1">
+
+```switch```</td>
+<td rowspan="1">.xci .XCI .nsp .NSP .nca .NCA .nso .NSO .nro .NRO</td>
+<td rowspan="1"><a href="https://yuzu-emu.org/wiki/faq/">Yuzu faq</a></td>
+      </tr>
+  
   <tr>
     <td>Virtual Boy</td><td>RA: <a href="https://docs.libretro.com/library/beetle_vb"><strong>(beetle_vb)</strong></a></td><td>
+
 
 ```virtualboy```</td><td>.vb .VB .zip .ZIP .7z .7Z</td><td></td>
   </tr>
@@ -295,6 +306,19 @@
   <tr>
     <td>RA: <a href="https://docs.libretro.com/library/dolphin/">dolphin</a></td><td><a href="https://docs.libretro.com/library/dolphin/#bios">dolphin</a></td>
   </tr>
+<tr>
+<td rowspan="2">Wii U<a href="https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines/_edit#emulation-support-across-devices">*</a></td>
+<td rowspan="2">SA: <a href="https://github.com/cemu-project/Cemu"><strong>(Cemu)</strong></a></td>
+<td rowspan="2">
+
+```wiiu```</td>
+<td rowspan="2">.wud .WUD .wux .WUX .wua .WUA</td>
+<td><a href="https://cemu.info/faq.html">Cemu faq</a></td>
+</tr>
+<tr>
+<td><a href="https://wiki.cemu.info/wiki/Main_Page">Wiki</a></td>
+</tr>   
+</tr>
   <tr>
     <td>Panasonic</td><td>3DO</td><td>RA: <a href="https://docs.libretro.com/library/opera"><strong>(opera)</strong></a></td><td>
 

@@ -22,7 +22,7 @@ The table below provides recommended settings per system, however emulating newe
 |Manufacturer|System|Enabled CPU Threads|Cooling Profile|Max TDP|CPU Governor|GPU Power Savings Mode<sup>1</sup>|WIFI Power Saving|
 |----|----|----|----|----|----|----|----|
 |Nintendo|GameCube, Wii|2|Quiet|Default|Schedutil|Auto|On|
-|Nintendo|Wii, Switch|All|Quiet|18w|Schedutil|Auto|On|
+|Nintendo|Wii U, Switch|6|Quiet|18w|Schedutil|Auto|On|
 |Sony|PS2|4|Quiet|18w|Schedutil|Auto|On|
 |Sony|PSP|2|Quiet|Default|Powersave|Auto|On|
 

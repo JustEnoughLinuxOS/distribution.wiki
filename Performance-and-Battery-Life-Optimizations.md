@@ -3,7 +3,7 @@ Optimizing for performance will have significant impact on battery life, however
 
 ### Recommended Global Settings
 
-|Enabled CPU Cores (threads)|Cooling Profile|Max TDP|CPU Governor|GPU Power Savings Mode<sup>1</sup>|WIFI Power Saving|
+|Enabled CPU Threads|Cooling Profile|Max TDP|CPU Governor|GPU Power Savings Mode<sup>1</sup>|WIFI Power Saving|
 |----|----|----|----|----|----|
 |All|Moderate|18w|Performance|Unavailable|Off|
 
@@ -12,14 +12,14 @@ JELOS includes an `Enhanced Power Saving` mode which is available in the `System
 
 ### Recommended Global Settings
 
-|Enabled CPU Cores (threads)|Cooling Profile|Max TDP|CPU Governor|GPU Power Savings Mode<sup>1</sup>|WIFI Power Saving|
+|Enabled CPU Threads|Cooling Profile|Max TDP|CPU Governor|GPU Power Savings Mode<sup>1</sup>|WIFI Power Saving|
 |----|----|----|----|----|----|
 |2|Quiet|Default|Powersave|Low|On|
 
 ### Recommended Settings Per System
 The table below provides recommended settings per system, however emulating newer systems will still have significant drain.
 
-|Manufacturer|System|Enabled CPU Cores (threads)|Cooling Profile|Max TDP|CPU Governor|GPU Power Savings Mode<sup>1</sup>|WIFI Power Saving|
+|Manufacturer|System|Enabled CPU Threads|Cooling Profile|Max TDP|CPU Governor|GPU Power Savings Mode<sup>1</sup>|WIFI Power Saving|
 |----|----|----|----|----|----|----|----|
 |Nintendo|GameCube, Wii|2|Quiet|Default|Schedutil|Auto|On|
 |Nintendo|Wii, Switch|All|Quiet|18w|Schedutil|Auto|On|

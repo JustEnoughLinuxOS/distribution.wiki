@@ -21,9 +21,8 @@ By default JELOS will detect your controller and configure RetroArch hotkeys aut
   * Back 5s: L1
   * Skip 60s: R2
   * Back 60s: L2
-  * Brightness Up: Fn+Vol-Up
-  * Brightness Down: Fn+Vol-Down
-> RG552, and Win600 use R2 rather than FN + Vol-Up/Down for brightness.
+  * Brightness Up: R2+Vol-Up
+  * Brightness Down: R2+Vol-Down
 
 [Reference](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/jelos/profile.d/98-jslisten)
 

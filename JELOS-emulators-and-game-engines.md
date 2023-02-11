@@ -412,7 +412,7 @@
 ```ngpc```</td><td>.ngc .NGC .zip .ZIP .7z .7Z</td><td></td>
   </tr>
   <tr>
-    <td rowspan="7" valign="top">Sony</td><td>PlayStation</td><td>RA: <a href="https://docs.libretro.com/library/pcsx_rearmed"><strong>(pcsx_rearmed)</strong></a>, <a href="https://github.com/libretro/swanstation">swanstation</a></td><td>
+    <td rowspan="9" valign="top">Sony</td><td>PlayStation</td><td>RA: <a href="https://docs.libretro.com/library/pcsx_rearmed"><strong>(pcsx_rearmed)</strong></a>, <a href="https://github.com/libretro/swanstation">swanstation</a></td><td>
 
 ```psx```</td><td>.bin .BIN .cue .CUE .img .IMG .mdf .MDF .pbp .PBP .toc .TOC .cbn .CBN .m3u .M3U .ccd .CCD .chd .CHD .iso .ISO</td><td><a href="https://docs.libretro.com/library/pcsx_rearmed/#bios">pcsx_rearmed</a></td>
   </tr>
@@ -439,6 +439,11 @@
   </tr>
   <tr>
     <td>RA: <a href="https://docs.libretro.com/library/pcsx2/">pcsx2</a></td><td><a href="https://docs.libretro.com/library/pcsx2/#bios">pcsx2</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">PlayStation 3 <a href="https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines/_edit#emulation-support-across-devices">*</a></td><td rowspan="2">SA: <a href="https://github.com/RPCS3/rpcs3.git"><strong>(rpcs3 sa)</strong></a></td><td rowspan="2">
+
+```ps3```</td><td rowspan="1">.ps3 .PS3 .bin .BIN</td><td>For bios, <a href="https://rpcs3.net/quickstart">install RPSC3 on your pc</a> and install the firmware there, then copy the contents of ```dev_flash``` to ```roms/bios/rpscs3/dev_flash```</td></tr><tr><td rowspan="1">Game subfolders within ```roms/ps3``` should have folder names that end with ```.ps3```</td><td> <a href="https://rpcs3.net/compatibility">Compatability List</a></td>
   </tr>
   <tr>
     <td>Watara</td><td>Watara Supervision</td><td>RA: <a href="https://store.steampowered.com/app/1844930/RetroArch__Potator"><strong>(potator)</strong></a></td><td>
@@ -643,4 +648,4 @@ cat /tmp/cores/yabasanshiro_libretro.info
 ```
 
 # Emulation Support Across Devices
-Support for Game Cube, Wii, PS2, and 3DS is not available on all devices.  Please see the [emulation virtual package source code](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/virtual/emulators/package.mk) for current availability.
+Support for Game Cube, Wii, PS2, PS3 and 3DS is not available on all devices.  Please see the [emulation virtual package source code](https://github.com/JustEnoughLinuxOS/distribution/blob/main/packages/virtual/emulators/package.mk) for current availability.

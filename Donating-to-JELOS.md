@@ -16,7 +16,7 @@ At JELOS we have been able to keep our expenses low by repurposing hardware and 
 | Project Hosting | GitHub | 1 | $0 | |
 				
 ## Build Infrastructure
-RandomDent operates as the primary build node for self-hosted GitHub actions. This is the node we use to build and push development and stable releases to GitHub. Trillian is our primary development host.  Node specs can be found in the table below:
+Our GitHub runners are the nodes we use to build and push releases to GitHub. Trillian is our primary development host.  Node specs can be found in the table below:
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|
@@ -30,5 +30,4 @@ GitHub serves our release packages, as well as our WIKI.  Our domain, https://ww
 | Project | URL | Comment |
 |----|----|----|
 | JELOS | https://github.com/JustEnoughLinuxOS/distribution | Project site, Stable Release Repository. |
-| JELOS Dev | https://github.com/JustEnoughLinuxOS/distribution-dev | Development Release Repository |
 | Documentation | https://github.com/JustEnoughLinuxOS/distribution/wiki | JELOS User Documentation | 

@@ -11,18 +11,18 @@ At JELOS we have been able to keep our expenses low by repurposing hardware and 
 |----|----|----|----|----|
 | Domain | jelos.org | 1| $12 | Annually |
 | Email | jelos.org | 1 | $11 | Annually |
-| Build/Dev Nodes | Trillian and Zaphod| 2 | $0	| |
+| Build Nodes | Marvin & Slartibartfast| 2 | $700	| One Time|
+| Development Nodes | Trillian | 1 | $0 | |
 | Project Hosting | GitHub | 1 | $0 | |
-| Target Devices | Manufacturer | N/A | N/A	| As Needed |
-| Total Spend | | | $23 Annually | |
 				
 ## Build Infrastructure
 RandomDent operates as the primary build node for self-hosted GitHub actions. This is the node we use to build and push development and stable releases to GitHub. Trillian is our primary development host.  Node specs can be found in the table below:
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|
-| zaphod | vCPU | 4c | 10GB vRAM | 530GB (NAS) | GitHub Runner |
-| trillian | i5-8250U | 4c/8t | 16GB DDR4 | 500GB SSD | Local Development |
+| marvin | Celeron N5095 | 4c/4t | 16GB | 1530GB SSD | GitHub Runner |
+| slartibartfast | Celeron N5095 | 4c/4t | 16GB | 1530GB SSD | GitHub Runner |
+| trillian | i5-8250U | 4c/8t | 16GB | 500GB SSD | Local Development |
 
 ## Project and Web Hosting
 GitHub serves our release packages, as well as our WIKI.  Our domain, https://www.jelos.org is hosted with GitHub pages and is a simple WIKI redirect.  Currently, JELOS does not take advantage of functionality that requires a paid GitHub plan.

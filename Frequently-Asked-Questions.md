@@ -9,7 +9,7 @@
 ## Will you support my device?
 We have a few requirements, if you meet them we will consider supporting your device.  Adding support is best effort, and not guaranteed.  Reach out to us on Discord to get started.
   * We require a development kit for each member of the team who will be working to support your device.
-  * We require access to your kernel and boot loader source code, and the ability to publish it at our leisure.  This is non-negotiable.
+  * We require access to your kernel and boot loader source code, GPU drivers, and the ability to publish everything at our leisure.  This is non-negotiable.
   * We require access to your technical documentation and support resources for assistance if needed.
 ## What if you stop working on JELOS?
   * I don't expect that to happen, however JELOS is an Open Source project hosted here on GitHub which means the source code is readily available for anyone in the world to pick up and continue where we left off.  Our [license model](https://tldrlegal.com/license/apache-license-2.0-(apache-2.0)) allows for this to happen by providing and encouraging redistribution ([freedom 2](https://www.gnu.org/philosophy/free-sw.en.html#four-freedoms)) and the right to distribute a modified version ([freedom 3](https://www.gnu.org/philosophy/free-sw.en.html#four-freedoms)).  JELOS only prohibits commercial use through our branding which is licensed by the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-sharealike-4.0-international-(cc-by-nc-sa-4.0)).

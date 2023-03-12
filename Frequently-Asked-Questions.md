@@ -23,6 +23,13 @@ We have a few requirements, if you meet them we will consider supporting your de
 ## I'm using an Intel or AMD based device and I have no sound.
   * Press Start, select System Settings, select your audio output device, save, then choose an available audio path.
 
+## EmuStation displays duplicate game titles. How can I disable a file extension to remove the duplicates? (e.g. display only ```.cue``` and don't display ```.bin``` files for PlayStation)
+
+  * Within EmuStation, select the relevant game system (e.g. PlayStation)
+  * Press ```Select``` to View Options
+  * In View Options section, choose View Customisation
+  * Under File Extensions, deselect any file extensions that are not required (e.g. deselect ```.bin``` for PlayStation when also using ```.cue``` files)
+
 ## How do I edit ```es_systems.cfg``` (for example, to modify the list of systems in EmuStation, add a custom core or script, or change the order that systems are displayed)?
 
   * Delete the ~/.config/emulationstation/es_systems.cfg symlink.

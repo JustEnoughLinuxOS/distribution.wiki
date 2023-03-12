@@ -92,6 +92,6 @@ device.
   * Back 60s: L2
   * Brightness Up: F+Vol-Up
   * Brightness Down: F+Vol-Down
-> Note: RG552, and Win600 use R2 rather than F.
+> Note: x86_64 devices use R2 rather than F.
 ## Credits
 Like any Linux distribution, this project is not the work of one person. It is the work of many persons all over the world who have developed the open source bits without which this project could not exist. Special thanks to CoreELEC, LibreELEC, and to developers and contributors across the handheld community.

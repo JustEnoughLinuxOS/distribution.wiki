@@ -11,7 +11,8 @@ At JELOS we have been able to keep our expenses low by repurposing hardware and 
 |----|----|----|----|----|
 | Domain | jelos.org | 1| $12 | Annually |
 | Email | jelos.org | 1 | $11 | Annually |
-| Build Nodes | Marvin & Slartibartfast| 2 | $700	| One Time|
+| Build Nodes | Marvin & Slartibartfast| 2 | $700 | One Time|
+| Build Node Storage | 1TB SSD | 2 | $128 | One Time|
 | Development Nodes | Trillian | 1 | $0 | |
 | Project Hosting | GitHub | 1 | $0 | |
 				

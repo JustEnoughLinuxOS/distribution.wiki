@@ -632,7 +632,7 @@
 
 <a href="https://github.com/JustEnoughLinuxOS/distribution/tree/main/packages/ui/emulationstation/config/common/es_systems.cfg">List of EmulationStation emulation cores and rom extensions</a>
 
-<a href="https://github.com/JustEnoughLinuxOS/distribution/tree/main/packages/games">JELOS emulators and libretro cores</a>
+<a href="https://github.com/JustEnoughLinuxOS/distribution/tree/main/packages/emulators">JELOS emulators and libretro cores</a>
 
 Retrieving list of all cores using Linux terminal
 ```

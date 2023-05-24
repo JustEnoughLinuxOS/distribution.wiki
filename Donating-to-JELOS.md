@@ -11,9 +11,9 @@ At JELOS we have been able to keep our expenses low by repurposing hardware and 
 |----|----|----|----|----|
 | Domain | jelos.org | 1| $12 | Annually |
 | Email | jelos.org | 1 | $11 | Annually |
-| Build Nodes | Marvin & Slartibartfast| 2 | $700 | One Time|
+| Build and Development Nodes | Deepthought & Trillian| 2 | $805 | Active|
+| Build Nodes | Marvin & Slartibartfast| 2 | $700 | Retired|
 | Build Node Storage | 1TB SSD | 2 | $128 | One Time|
-| Development Nodes | Trillian | 1 | $0 | |
 | Project Hosting | GitHub | 1 | $0 | |
 				
 ## Build Infrastructure
@@ -21,9 +21,8 @@ Our GitHub runners are the nodes we use to build and push releases to GitHub. Tr
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|
-| marvin | Celeron N5095 | 4c/4t | 16GB | 1530GB SSD | GitHub Runner |
-| slartibartfast | Celeron N5095 | 4c/4t | 16GB | 1530GB SSD | GitHub Runner |
-| trillian | i5-8250U | 4c/8t | 16GB | 500GB SSD | Local Development |
+| deepthought | Ryzen 7 5800H | 8c/16t | 32GB | 1530GB SSD | GitHub Runner |
+| trillian | Ryzen 7 5800H | 8c/16t | 32GB | 1530GB SSD | Local Development & Backup GitHub Runner |
 
 ## Project and Web Hosting
 GitHub serves our release packages, as well as our WIKI.  Our domain, https://www.jelos.org is hosted with GitHub pages and is a simple WIKI redirect.  Currently, JELOS does not take advantage of functionality that requires a paid GitHub plan.

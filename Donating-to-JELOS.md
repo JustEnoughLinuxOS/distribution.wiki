@@ -6,7 +6,7 @@ Thank you for your interest in donating to JELOS!  At this time we are not accep
 * Open Source development is not considered charitable activity in some parts of the world, including the United States.  Accepting donations can create unnecessary complexity for the project, and for the person donating.
 				
 ## Build Infrastructure
-Our GitHub runners are the nodes we use to build and push releases to GitHub. Trillian is our primary development host.  Node specs can be found in the table below:
+Our GitHub runners are the nodes we use to build and push releases to GitHub. Trillian is our primary development host, Deepthought is our primary release builder.  Node specs can be found in the table below:
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|

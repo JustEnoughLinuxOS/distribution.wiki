@@ -10,8 +10,8 @@ Our GitHub runners are the nodes we use to build and push releases to GitHub. Tr
 
 | Name | CPU | Cores/Threads | RAM | Disk | Usage |
 |----|----|----|----|----|----|
-| deepthought | Ryzen 7 5800H | 8c/16t | 32GB | 2TB SSD | GitHub Runner |
-| trillian | Ryzen 7 5800H | 8c/16t | 32GB | 1530GB SSD | Local Development & Backup GitHub Runner |
+| deepthought | Ryzen 7 5800H | 8c/16t | 32GB | 2TB NVMe SSD | GitHub Runner |
+| trillian | Ryzen 7 5800H | 8c/16t | 32GB | 2TB NVMe SSD | Local Development |
 
 ## Project and Web Hosting
 GitHub serves our release packages, as well as our WIKI.  Our domain, https://www.jelos.org is hosted with GitHub pages and is a simple WIKI redirect.  Currently, JELOS does not take advantage of functionality that requires a paid GitHub plan.

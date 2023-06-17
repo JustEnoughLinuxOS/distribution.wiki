@@ -35,6 +35,24 @@ By default JELOS will detect your controller and configure RetroArch hotkeys aut
     <td><a href="https://github.com/midwan/amiberry/wiki">Amiberry</a></td><td><a href="https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)">Standalone</a></td>
   </tr>
   <tr>
+    <td valign="top"><a href="https://github.com/dolphin-emu/dolphin">dolphin (dolphin-sa)</a></td><td><a href="https://dolphin-emu.org/">Standalone</a>
+    
+```
+HOTKEYS (BASED ON GAMECUBE CONTROLLER PROFILE)
+=======
+SELECT hotkey enable                
+START  exit to EmulationStation ("ES")
+R     save state
+L     load state
+A     screenshot
+B     internal resolution
+Z     gamespeed (fast forward)
+X     aspect ratio
+Y     fps on / off
+```
+</td>
+  </tr>
+  <tr>
     <td><a href="http://maniacsvault.net/ecwolf/wiki/Main_Page">ecwolf</a></td><td><a href="http://maniacsvault.net/ecwolf/wiki/Game_data">Game Engine</a></td>
   </tr>
   <tr>

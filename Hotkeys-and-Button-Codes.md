@@ -46,9 +46,11 @@ R     save state
 L     load state
 A     screenshot
 B     internal resolution
-Z     gamespeed (fast forward)
+Z     game speed (fast forward)
 X     aspect ratio
 Y     fps on / off
+DUP   +1 save state slot
+DDOWN -1 save state slot
 ```
 </td>
   </tr>

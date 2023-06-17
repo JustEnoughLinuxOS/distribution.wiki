@@ -35,7 +35,7 @@ By default JELOS will detect your controller and configure RetroArch hotkeys aut
     <td><a href="https://github.com/midwan/amiberry/wiki">Amiberry</a></td><td><a href="https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)">Standalone</a></td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/dolphin-emu/dolphin">dolphin (dolphin-sa)</a></td><td><a href="https://dolphin-emu.org/">Standalone</a>
+    <td valign="top"><a href="https://github.com/dolphin-emu/dolphin">Dolphin (dolphin-sa)</a></td><td><a href="https://dolphin-emu.org/">Standalone</a>
     
 ```
 HOTKEYS (BASED ON GAMECUBE CONTROLLER PROFILE)

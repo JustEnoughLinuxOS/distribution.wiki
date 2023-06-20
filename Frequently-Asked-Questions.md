@@ -16,7 +16,7 @@ If you would like to receive permission from our project to redistribute JELOS, 
 To receive permission to redistribute JELOS the following *minimum* criteria must be met.
 
 1. We receive sources for device(s) before they ship to consumers and we have irrevokable authority to publish at our leisure.  We strongly prefer device makers contribute changes to support their device(s) directly to the distribution themselves.
-2. Every JELOS team member (including core developers, moderation team, and outside contributors), as well as any community developer designated by JELOS to receive devices shall receive all devices planned, supported by, or bundled with JELOS for as long as the device maker manufactures the device.
+2. Provide, upon request, device samples for every JELOS team member (including core developers, moderation team, and outside contributors), as well as any community developer designated by JELOS, for all devices planned, supported by, or bundled with JELOS for as long as the device maker manufactures the device.
 3. It is up to the requestor to secure distribution rights for software included with JELOS that is not developed or owned by JELOS.
 4. A support representative must join and participate in our community to support their device(s).
 

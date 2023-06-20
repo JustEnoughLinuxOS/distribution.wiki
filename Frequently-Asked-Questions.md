@@ -7,7 +7,7 @@
   * [See JELOS emulators and game engines](https://github.com/JustEnoughLinuxOS/distribution/wiki/JELOS-emulators-and-game-engines)
 
 ## Licensing JELOS for redistribution
-JELOS utilizes a non-commercial CC BY-NC-SA 4.0 copyleft license on our branding which is intended to prevent abuse of our software.  Device Makers and others who would like to bundle on devices or sell copies of JELOS may not do so without our express permission.
+JELOS utilizes a non-commercial CC BY-NC-SA 4.0 copyleft license on our branding which is intended to prevent abuse of our software.  Device Makers and others who would like to bundle on devices may not do so without our express permission.
 
 ### Redistribution Authorization Requirements
 If you would like to receive permission from our project to redistribute JELOS, you must request permission in writing.  We can be reached at contact@jelos.org.

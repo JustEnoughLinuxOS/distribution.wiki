@@ -23,6 +23,9 @@ To receive permission to redistribute JELOS the following *minimum* criteria mus
 3. It is up to the requestor to secure distribution rights for software included with JELOS that is not developed or owned by JELOS.
 4. A support representative must join and participate in our community to support their device(s).
 
+#### Selling JELOS
+JELOS branding is licensed for non-commercial use only.  Even if approved to be distributed on a device, it is not allowed to be sold or included as an up charge in any form what-so-ever.  Period.  This is not negotiable.
+
 ## What if you stop working on JELOS?
   * I don't expect that to happen, however JELOS is an Open Source project hosted here on GitHub which means the source code is readily available for anyone in the world to pick up and continue where we left off.  Our [license model](https://tldrlegal.com/license/apache-license-2.0-(apache-2.0)) allows for this to happen by providing and encouraging redistribution ([freedom 2](https://www.gnu.org/philosophy/free-sw.en.html#four-freedoms)) and the right to distribute a modified version ([freedom 3](https://www.gnu.org/philosophy/free-sw.en.html#four-freedoms)).  JELOS only prohibits commercial use through our branding which is licensed by the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-sharealike-4.0-international-(cc-by-nc-sa-4.0)).
 

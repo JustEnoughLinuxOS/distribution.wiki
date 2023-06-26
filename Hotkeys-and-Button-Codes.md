@@ -22,6 +22,7 @@ By default JELOS will detect your controller and configure RetroArch hotkeys aut
   * Skip 60s: R2
   * Back 60s: L2
   * Battery Status: L2+Vol-Up
+  * WIFI Toggle: L2+Vol-Down
   * Brightness Up: R2+Vol-Up
   * Brightness Down: R2+Vol-Down
 

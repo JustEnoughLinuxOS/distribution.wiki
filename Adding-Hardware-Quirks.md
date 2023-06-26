@@ -40,7 +40,7 @@ Using this data, we will create a match rule to match our panel struct in drm_pa
 
 Save, and build your patch following the instructions in BUILDING.md.  Place your patch in `packages/kernel/linux/patches/AMD64` or the appropriate device directory, and run a test build.
 
-> Note: DMI_EXACT_MATCH or DMI_MATCH can be used.  DMI_EXACT_MATCH is as implied, an exact match.  DMI_MATCH will match that include "AIR Plus"
+> Note: DMI_EXACT_MATCH or DMI_MATCH can be used.  DMI_EXACT_MATCH is as implied, an exact match.  DMI_MATCH will match that any device where its DMI data includes "AIR Plus"
 
 ## Hardware
 Adding hardware quirks are simple, and many examples can be found in `packages/hardware/quirks/devices`.  To begin, review an existing quirk to familiarize yourself with the pattern.

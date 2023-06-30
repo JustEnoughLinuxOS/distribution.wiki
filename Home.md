@@ -28,7 +28,7 @@ JELOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 
 > <sup>1</sup> While not technically supported, JELOS is known to work well on a variety of generic x86_64 devices including gaming PCs, mini PCs, and laptop computers.
 
-> <sup>2</sup> Anbernic RG353P/M/V/VS devices with both v1 and v2 displays are supported.
+> <sup>2</sup> Anbernic RG353P/M/V/VS devices with both v1 and v2 displays are supported.  RG353PS will not be supported.
 
 > <sup>3</sup> To boot JELOS on Ayaneo devices, hold LC and volume up and press the power button, continue holding "LC" and volume up until the Ayaneo logo appears.  Select the storage device with JELOS from the boot menu using the Ayaneo button, and then press volume up to boot the distribution.
 
